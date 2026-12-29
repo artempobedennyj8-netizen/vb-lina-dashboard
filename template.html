@@ -7,41 +7,78 @@
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      background: #EEF1F6;
+      background: #E2E7F0;
       color: #111315;
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "Segoe UI", Roboto, sans-serif;
     }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     .card-white {
       background: #FFFFFF;
-      border-radius: 24px;
-      box-shadow: 0 2px 12px rgba(17, 19, 21, 0.04);
-      border: 1px solid rgba(17, 19, 21, 0.05);
+      border-radius: 22px;
+      box-shadow: 0 4px 20px rgba(17, 19, 21, 0.06), 0 1px 3px rgba(17, 19, 21, 0.04);
+      border: 1px solid rgba(17, 19, 21, 0.08);
     }
+    .section-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      box-shadow: 0 8px 28px rgba(17, 19, 21, 0.07), 0 1px 4px rgba(17, 19, 21, 0.05);
+      border: 1px solid rgba(17, 19, 21, 0.09);
+    }
+    .section-accent-bar { height: 4px; width: 100%; border-radius: 24px 24px 0 0; }
     .card-dark {
       background: #111315;
       color: #FFFFFF;
-      border-radius: 24px;
-      box-shadow: 0 8px 24px rgba(17, 19, 21, 0.14);
+      border-radius: 22px;
+      box-shadow: 0 10px 28px rgba(17, 19, 21, 0.18);
     }
     .card-lime {
       background: #D7FF3E;
       color: #111315;
-      border-radius: 24px;
-      box-shadow: 0 4px 16px rgba(215, 255, 62, 0.35);
+      border-radius: 22px;
+      box-shadow: 0 6px 20px rgba(215, 255, 62, 0.35);
+    }
+    .sticky-nav {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(17, 19, 21, 0.09);
+      box-shadow: 0 8px 24px rgba(17, 19, 21, 0.08);
+      border-radius: 18px;
+    }
+    .nav-pill {
+      color: #4B5563;
+      background: transparent;
+      transition: all 0.16s ease;
+    }
+    .nav-pill:hover { background: #EEF2F7; color: #111315; }
+    .nav-pill-active {
+      background: #111315 !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 2px 8px rgba(17, 19, 21, 0.18);
+    }
+    .nav-pill-active .nav-num { color: #D7FF3E !important; }
+    .section-anchor { scroll-margin-top: 86px; }
+    .section-hidden { display: none !important; }
+    .filter-strip {
+      background: #F5F7FB;
+      border-top: 1px solid #E6EBF3;
+      border-bottom: 1px solid #E6EBF3;
     }
     .pill-input {
       background: #F4F6F9;
-      border: 1px solid #E5E9F0;
+      border: 1px solid #DCE2EC;
       border-radius: 9999px;
       color: #111315;
       transition: all 0.15s ease;
     }
-    .pill-input:hover { background: #ECEFF4; }
+    .filter-strip .pill-input { background: #FFFFFF; }
+    .pill-input:hover { background: #ECEFF4; border-color: #C5CFDF; }
+    .filter-strip .pill-input:hover { background: #FAFBFE; }
     .pill-input-active {
       background: #FFFFFF;
-      border: 1px solid #111315;
+      border: 1.5px solid #111315;
       border-radius: 9999px;
       color: #111315;
     }
@@ -56,26 +93,28 @@
     th.sortable { cursor: pointer; user-select: none; transition: color 0.15s ease; }
     th.sortable:hover { color: #111315; }
     .scroll-thin::-webkit-scrollbar { height: 6px; width: 6px; }
-    .scroll-thin::-webkit-scrollbar-thumb { background: #D5DCE6; border-radius: 9999px; }
-    tbody tr:hover { background: #F5F7FA; }
-    tbody tr:hover td.sticky-col { background: #F5F7FA; }
-    tfoot tr td.sticky-col { background: #F4F6F9; }
+    .scroll-thin::-webkit-scrollbar-thumb { background: #C5CFDF; border-radius: 9999px; }
+    tbody tr:nth-child(even) { background: #FAFBFD; }
+    tbody tr:nth-child(even) td.sticky-col { background: #FAFBFD; }
+    tbody tr:hover { background: #EEF4FF !important; }
+    tbody tr:hover td.sticky-col { background: #EEF4FF !important; }
+    tfoot tr td.sticky-col { background: #EDF1F7; }
+    .col-group-sep { border-left: 1px solid #DCE3EE; }
   </style>
 </head>
 <body class="antialiased m-0 p-0">
-  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-5 space-y-5">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 pt-5 pb-16">
 
-    <!-- TOP FLOATING NAVBAR (Calescence style) -->
-    <header class="card-white px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+    <!-- TOP FLOATING NAVBAR -->
+    <header class="card-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <!-- Lime brand mark -->
-        <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 font-bold text-base" style="background:#D7FF3E; color:#111315;">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold text-base shadow-sm" style="background:#D7FF3E; color:#111315;">
           ВБ
         </div>
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <span id="projName" class="text-base font-bold tracking-tight text-[#111315]">ВБ Лина</span>
-            <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#111315] text-white">Дашборд</span>
+            <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#111315] text-white">Сквозной дашборд</span>
           </div>
           <div id="updatedBadge" class="text-xs text-[#6B7280]"></div>
         </div>
@@ -83,18 +122,53 @@
 
       <!-- Right controls: VAT pill switcher + Reset -->
       <div class="flex flex-wrap items-center gap-2">
-        <div class="inline-flex rounded-full bg-[#F4F6F9] p-1 text-xs" role="group" aria-label="Режим НДС">
+        <div class="inline-flex rounded-full bg-[#F1F4F9] p-1 text-xs border border-[#E2E7F0]" role="group" aria-label="Режим НДС">
           <button id="vatOn" class="px-3.5 py-1.5 rounded-full font-semibold transition-all pill-black">С НДС</button>
           <button id="vatOff" class="px-3.5 py-1.5 rounded-full font-medium text-[#6B7280] transition-all">Без НДС</button>
         </div>
-        <button id="resetBtn" class="text-xs font-medium px-4 py-2 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] transition-colors">
+        <button id="resetBtn" class="text-xs font-medium px-4 py-2 rounded-full bg-[#F1F4F9] hover:bg-[#E2E7F0] text-[#111315] border border-[#E2E7F0] transition-colors">
           Сбросить всё
         </button>
       </div>
     </header>
 
+    <!-- STICKY SECTION NAVIGATION + VIEW MODE SWITCHER -->
+    <nav id="sectionNav" class="sticky top-3 z-30 mt-4 sticky-nav px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-1 overflow-x-auto scroll-thin py-0.5">
+        <button type="button" data-nav="overview" class="nav-pill nav-pill-active px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#6B7280]">01</span><span>Обзор</span>
+        </button>
+        <button type="button" data-nav="channels" class="nav-pill px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#2563EB]">02</span><span>Каналы</span>
+        </button>
+        <button type="button" data-nav="funnels" class="nav-pill px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#111315]">03</span><span>Воронки</span>
+        </button>
+        <button type="button" data-nav="specs" class="nav-pill px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#15803D]">04</span><span>Таргетологи</span>
+        </button>
+        <button type="button" data-nav="matrix" class="nav-pill px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#B45309]">05</span><span>Таргетолог × Воронка</span>
+        </button>
+        <button type="button" data-nav="daily" class="nav-pill px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+          <span class="nav-num text-[10px] font-bold text-[#64748B]">06</span><span>По дням</span>
+        </button>
+      </div>
+      <div class="inline-flex rounded-xl bg-[#F1F4F9] p-1 text-xs border border-[#E2E7F0] shrink-0" role="group" aria-label="Режим показа разделов">
+        <button type="button" id="viewAllBtn" class="px-3 py-1 rounded-lg font-semibold transition-all pill-black">Вся лента</button>
+        <button type="button" id="viewTabsBtn" class="px-3 py-1 rounded-lg font-medium text-[#6B7280] transition-all">По вкладкам</button>
+      </div>
+    </nav>
+
     <!-- GLOBAL FILTER BAR -->
-    <section class="card-white px-5 py-4">
+    <section class="card-white mt-4 px-5 py-4">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[#4B5563]">Общие фильтры дашборда</span>
+        </div>
+        <span class="text-[11px] text-[#6B7280] hidden sm:inline">Применяются ко всем блокам, если внутри блока не задан свой фильтр</span>
+      </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
         <label class="flex flex-col gap-1.5">
           <span class="text-[#6B7280] font-medium pl-2">Дата с</span>
@@ -110,153 +184,252 @@
       </div>
     </section>
 
-    <!-- TIER 1: 8 ОТДЕЛЬНЫХ KPI-ПЛИТОК (4 × 2, с чёрной и лаймовой акцентными карточками как в референсе) -->
-    <section id="kpiGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></section>
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 01: ОБЗОР, KPI И ДИНАМИКА                                    -->
+    <!-- =================================================================== -->
+    <div id="sec-overview" data-section="overview" class="section-anchor mt-10 space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#111315] text-[#D7FF3E] text-xs font-bold tabular-nums tracking-wide shrink-0">01</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Обзор и динамика</h2>
+          <p class="text-xs text-[#64748B]">Главные KPI, график расхода/выручки и сквозная воронка</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
 
-    <!-- TIER 2: ДИНАМИКА (синие скруглённые столбики со штриховкой) + СКВОЗНАЯ ВОРОНКА -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <div class="lg:col-span-7 card-white p-5 sm:p-6 flex flex-col gap-4 min-w-0">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 rounded-full bg-[#F4F6F9] flex items-center justify-center text-xs font-bold text-[#111315]">↗</div>
+      <!-- TIER 1: 8 ОТДЕЛЬНЫХ KPI-ПЛИТОК -->
+      <section id="kpiGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></section>
+
+      <!-- TIER 2: ДИНАМИКА + СКВОЗНАЯ ВОРОНКА -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 card-white p-5 sm:p-6 flex flex-col gap-4 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-full bg-[#EFF6FF] flex items-center justify-center text-xs font-bold text-[#2563EB]">↗</div>
+              <div>
+                <h3 class="text-sm font-semibold text-[#111315]">Динамика показателей</h3>
+                <p class="text-xs text-[#6B7280]">По выбранному периоду</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <div class="inline-flex rounded-full bg-[#F4F6F9] p-1" id="granSwitch">
+                <button data-gran="day" class="px-3 py-1 rounded-full font-semibold pill-blue">Дни</button>
+                <button data-gran="week" class="px-3 py-1 rounded-full font-medium text-[#6B7280]">Недели</button>
+                <button data-gran="month" class="px-3 py-1 rounded-full font-medium text-[#6B7280]">Месяцы</button>
+              </div>
+              <select id="chartMetric" class="px-3 py-1.5 pill-input text-xs font-medium">
+                <option value="spend">Бюджет факт vs план</option>
+                <option value="leads">Лиды</option>
+                <option value="cpl">Цена лида (CPL)</option>
+                <option value="revenue">Выручка (сквозная)</option>
+              </select>
+            </div>
+          </div>
+          <div id="chartContainer" class="relative w-full overflow-x-auto scroll-thin"></div>
+          <div id="chartLegend" class="flex flex-wrap items-center gap-5 text-xs text-[#6B7280]"></div>
+        </div>
+
+        <div class="lg:col-span-5 card-white p-5 sm:p-6 flex flex-col gap-4 min-w-0">
+          <div class="flex items-start justify-between gap-2">
             <div>
-              <h2 class="text-sm font-semibold text-[#111315]">Динамика показателей</h2>
-              <p class="text-xs text-[#6B7280]">По выбранному периоду</p>
+              <h3 class="text-sm font-semibold text-[#111315]">Сквозная воронка конверсий</h3>
+              <p class="text-xs text-[#6B7280] mt-0.5">Этапы, конверсия и стоимость</p>
             </div>
+            <span id="funnelScopeBadge" class="text-xs px-3 py-1 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium tabular-nums shrink-0"></span>
           </div>
-          <div class="flex flex-wrap items-center gap-2 text-xs">
-            <div class="inline-flex rounded-full bg-[#F4F6F9] p-1" id="granSwitch">
-              <button data-gran="day" class="px-3 py-1 rounded-full font-semibold pill-blue">Дни</button>
-              <button data-gran="week" class="px-3 py-1 rounded-full font-medium text-[#6B7280]">Недели</button>
-              <button data-gran="month" class="px-3 py-1 rounded-full font-medium text-[#6B7280]">Месяцы</button>
+          <div id="funnelViz" class="space-y-3.5 flex-1 flex flex-col justify-center"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 02: СВОДКА ПО КАНАЛАМ                                        -->
+    <!-- =================================================================== -->
+    <div id="sec-channels" data-section="channels" class="section-anchor mt-14 space-y-3.5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#2563EB] text-white text-xs font-bold tabular-nums tracking-wide shrink-0">02</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Сводка по каналам</h2>
+          <p class="text-xs text-[#64748B]">Сравнение площадок: бюджет, лиды, воронка SCAN и окупаемость</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
+
+      <section class="section-card">
+        <div class="section-accent-bar" style="background:#2563EB;"></div>
+        <div class="px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-[#EFF6FF] text-[#2563EB] flex items-center justify-center text-sm font-bold">◈</span>
+            <h3 class="text-base font-bold text-[#111315]">Каналы трафика</h3>
+            <span id="channelCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#EFF6FF] text-[#2563EB] font-semibold"></span>
+          </div>
+          <button id="rst_channel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
+        </div>
+        <div class="filter-strip px-5 sm:px-6 py-3.5">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+            <div id="dr_from_channel"></div>
+            <div id="dr_to_channel"></div>
+            <div id="dd_ch_ch" class="col-span-2 sm:col-span-1"></div>
+          </div>
+        </div>
+        <div class="px-5 sm:px-6 py-4 overflow-x-auto scroll-thin">
+          <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="channelTable"></table>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 03: СВОДКА ПО ВОРОНКАМ                                       -->
+    <!-- =================================================================== -->
+    <div id="sec-funnels" data-section="funnels" class="section-anchor mt-14 space-y-3.5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#111315] text-white text-xs font-bold tabular-nums tracking-wide shrink-0">03</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Сводка по воронкам</h2>
+          <p class="text-xs text-[#64748B]">Эффективность каждой посадки в связке «канал · воронка»</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
+
+      <section class="section-card">
+        <div class="section-accent-bar" style="background:#111315;"></div>
+        <div class="px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-[#111315] text-[#D7FF3E] flex items-center justify-center text-sm font-bold">⏷</span>
+            <h3 class="text-base font-bold text-[#111315]">Воронки (канал · воронка)</h3>
+            <span id="funnelCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F1F4F9] text-[#111315] font-semibold"></span>
+          </div>
+          <button id="rst_funnel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
+        </div>
+        <div class="filter-strip px-5 sm:px-6 py-3.5">
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3 text-xs">
+            <div id="dr_from_funnel"></div>
+            <div id="dr_to_funnel"></div>
+            <div id="dd_fn_ch"></div>
+            <div id="dd_fn_fn"></div>
+          </div>
+        </div>
+        <div class="px-5 sm:px-6 py-4 overflow-x-auto scroll-thin">
+          <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="funnelTable"></table>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 04: СВОДКА ПО ТАРГЕТОЛОГАМ                                   -->
+    <!-- =================================================================== -->
+    <div id="sec-specs" data-section="specs" class="section-anchor mt-14 space-y-3.5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#15803D] text-white text-xs font-bold tabular-nums tracking-wide shrink-0">04</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Сводка по таргетологам</h2>
+          <p class="text-xs text-[#64748B]">Результаты каждого специалиста по всем его каналам и посадкам</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
+
+      <section class="section-card">
+        <div class="section-accent-bar" style="background:#15803D;"></div>
+        <div class="px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-[#DCFCE7] text-[#15803D] flex items-center justify-center text-sm font-bold">●</span>
+            <h3 class="text-base font-bold text-[#111315]">Таргетологи</h3>
+            <span id="specCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] font-semibold"></span>
+          </div>
+          <button id="rst_spec" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
+        </div>
+        <div class="filter-strip px-5 sm:px-6 py-3.5">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+            <div id="dr_from_spec"></div>
+            <div id="dr_to_spec"></div>
+            <div id="dd_sp_sp" class="col-span-2 sm:col-span-1"></div>
+          </div>
+        </div>
+        <div class="px-5 sm:px-6 py-4 overflow-x-auto scroll-thin">
+          <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="specTable"></table>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 05: МАТРИЦА ТАРГЕТОЛОГ × ВОРОНКА                             -->
+    <!-- =================================================================== -->
+    <div id="sec-matrix" data-section="matrix" class="section-anchor mt-14 space-y-3.5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#B45309] text-white text-xs font-bold tabular-nums tracking-wide shrink-0">05</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Таргетолог × Воронка</h2>
+          <p class="text-xs text-[#64748B]">Детальная связка: кто, на какой площадке и на какой воронке даёт деньги</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
+
+      <section class="section-card">
+        <div class="section-accent-bar" style="background:#B45309;"></div>
+        <div class="px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-[#FEF3C7] text-[#B45309] flex items-center justify-center text-sm font-bold">⊞</span>
+            <h3 class="text-base font-bold text-[#111315]">Связки «Таргетолог × Канал × Воронка»</h3>
+            <span id="sfCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#FEF3C7] text-[#B45309] font-semibold"></span>
+          </div>
+          <button id="rst_specFunnel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
+        </div>
+        <div class="filter-strip px-5 sm:px-6 py-3.5">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+            <div id="dr_from_specFunnel"></div>
+            <div id="dr_to_specFunnel"></div>
+            <div id="dd_sf_sp"></div>
+            <div id="dd_sf_ch"></div>
+            <div id="dd_sf_fn" class="col-span-2 sm:col-span-1"></div>
+          </div>
+        </div>
+        <div class="px-5 sm:px-6 py-4 overflow-x-auto scroll-thin">
+          <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="specFunnelTable"></table>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- РАЗДЕЛ 06: ЕЖЕДНЕВНАЯ ДЕТАЛИЗАЦИЯ                                   -->
+    <!-- =================================================================== -->
+    <div id="sec-daily" data-section="daily" class="section-anchor mt-14 space-y-3.5">
+      <div class="flex items-center gap-3">
+        <span class="px-2.5 py-1 rounded-lg bg-[#475569] text-white text-xs font-bold tabular-nums tracking-wide shrink-0">06</span>
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-[#111315] leading-tight">Ежедневная детализация</h2>
+          <p class="text-xs text-[#64748B]">Сырые дневные показатели из таблицы трафика + плановый бюджет</p>
+        </div>
+        <div class="hidden sm:block h-px flex-1 bg-[#CBD5E1] ml-3"></div>
+      </div>
+
+      <details id="dailyDetails" class="section-card">
+        <summary class="cursor-pointer select-none list-none">
+          <div class="section-accent-bar" style="background:#475569;"></div>
+          <div class="px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-xl bg-[#F1F5F9] text-[#475569] flex items-center justify-center text-sm font-bold">≡</span>
+              <span class="text-base font-bold text-[#111315]">Таблица по дням (нажми, чтобы раскрыть)</span>
             </div>
-            <select id="chartMetric" class="px-3 py-1.5 pill-input text-xs font-medium">
-              <option value="spend">Бюджет факт vs план</option>
-              <option value="leads">Лиды</option>
-              <option value="cpl">Цена лида (CPL)</option>
-              <option value="revenue">Выручка (сквозная)</option>
-            </select>
+            <span id="dailyCountBadge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#F1F5F9] text-[#475569]"></span>
+          </div>
+        </summary>
+        <div class="filter-strip px-5 sm:px-6 py-3.5 space-y-3">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
+            <div id="dr_from_daily"></div>
+            <div id="dr_to_daily"></div>
+            <div id="dd_d_ch"></div>
+            <div id="dd_d_fn"></div>
+            <div id="dd_d_sp" class="col-span-2 sm:col-span-1"></div>
+          </div>
+          <div class="flex justify-end">
+            <button id="rst_daily" class="hidden text-xs px-3 py-1.5 rounded-full bg-white hover:bg-[#E7EBF2] text-[#111315] border border-[#DCE2EC] font-medium">Сбросить фильтры детализации ↺</button>
           </div>
         </div>
-        <div id="chartContainer" class="relative w-full overflow-x-auto scroll-thin"></div>
-        <div id="chartLegend" class="flex flex-wrap items-center gap-5 text-xs text-[#6B7280]"></div>
-      </div>
-
-      <div class="lg:col-span-5 card-white p-5 sm:p-6 flex flex-col gap-4 min-w-0">
-        <div class="flex items-start justify-between gap-2">
-          <div>
-            <h2 class="text-sm font-semibold text-[#111315]">Сквозная воронка конверсий</h2>
-            <p class="text-xs text-[#6B7280] mt-0.5">Этапы, конверсия и стоимость</p>
-          </div>
-          <span id="funnelScopeBadge" class="text-xs px-3 py-1 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium tabular-nums shrink-0"></span>
-        </div>
-        <div id="funnelViz" class="space-y-3.5 flex-1 flex flex-col justify-center"></div>
-      </div>
-    </section>
-
-    <!-- TIER 3: СВОДНЫЕ ТАБЛИЦЫ (с CAC и чистыми списками таргетологов) -->
-
-    <!-- TABLE 1: СВОДКА ПО КАНАЛАМ -->
-    <section class="card-white p-5 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <h2 class="text-base font-semibold text-[#111315]">Сводка по каналам</h2>
-          <span id="channelCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium"></span>
-        </div>
-        <button id="rst_channel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
-        <div id="dr_from_channel"></div>
-        <div id="dr_to_channel"></div>
-        <div id="dd_ch_ch" class="col-span-2 sm:col-span-1"></div>
-      </div>
-      <div class="overflow-x-auto scroll-thin">
-        <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="channelTable"></table>
-      </div>
-    </section>
-
-    <!-- TABLE 2: СВОДКА ПО ВОРОНКАМ (КАНАЛ · ВОРОНКА) -->
-    <section class="card-white p-5 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <h2 class="text-base font-semibold text-[#111315]">Сводка по воронкам (канал · воронка)</h2>
-          <span id="funnelCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium"></span>
-        </div>
-        <button id="rst_funnel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3 text-xs">
-        <div id="dr_from_funnel"></div>
-        <div id="dr_to_funnel"></div>
-        <div id="dd_fn_ch"></div>
-        <div id="dd_fn_fn"></div>
-      </div>
-      <div class="overflow-x-auto scroll-thin">
-        <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="funnelTable"></table>
-      </div>
-    </section>
-
-    <!-- TABLE 3: СВОДКА ПО ТАРГЕТОЛОГАМ -->
-    <section class="card-white p-5 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <h2 class="text-base font-semibold text-[#111315]">Сводка по таргетологам</h2>
-          <span id="specCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium"></span>
-        </div>
-        <button id="rst_spec" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
-        <div id="dr_from_spec"></div>
-        <div id="dr_to_spec"></div>
-        <div id="dd_sp_sp" class="col-span-2 sm:col-span-1"></div>
-      </div>
-      <div class="overflow-x-auto scroll-thin">
-        <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="specTable"></table>
-      </div>
-    </section>
-
-    <!-- TABLE 4: ТАРГЕТОЛОГ × ВОРОНКА -->
-    <section class="card-white p-5 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <h2 class="text-base font-semibold text-[#111315]">Таргетолог × Воронка</h2>
-          <span id="sfCountBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F4F6F9] text-[#6B7280] font-medium"></span>
-        </div>
-        <button id="rst_specFunnel" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить блок ↺</button>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
-        <div id="dr_from_specFunnel"></div>
-        <div id="dr_to_specFunnel"></div>
-        <div id="dd_sf_sp"></div>
-        <div id="dd_sf_ch"></div>
-        <div id="dd_sf_fn" class="col-span-2 sm:col-span-1"></div>
-      </div>
-      <div class="overflow-x-auto scroll-thin">
-        <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="specFunnelTable"></table>
-      </div>
-    </section>
-
-    <!-- TABLE 5: ЕЖЕДНЕВНАЯ ДЕТАЛИЗАЦИЯ -->
-    <details class="card-white p-5 sm:p-6">
-      <summary class="text-base font-semibold text-[#111315] cursor-pointer select-none flex flex-wrap items-center justify-between gap-2">
-        <span>Ежедневная детализация (по дням из таблицы трафика + план бюджета)</span>
-        <span id="dailyCountBadge" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-[#F4F6F9] text-[#6B7280]"></span>
-      </summary>
-      <div class="mt-4 space-y-4">
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-xs">
-          <div id="dr_from_daily"></div>
-          <div id="dr_to_daily"></div>
-          <div id="dd_d_ch"></div>
-          <div id="dd_d_fn"></div>
-          <div id="dd_d_sp" class="col-span-2 sm:col-span-1"></div>
-        </div>
-        <div class="flex justify-end">
-          <button id="rst_daily" class="hidden text-xs px-3 py-1.5 rounded-full bg-[#F4F6F9] hover:bg-[#E7EBF2] text-[#111315] font-medium">Сбросить фильтры детализации ↺</button>
-        </div>
-        <div class="overflow-x-auto scroll-thin max-h-[420px]">
+        <div class="px-5 sm:px-6 py-4 overflow-x-auto scroll-thin max-h-[440px]">
           <table class="w-full text-xs border-collapse tabular-nums whitespace-nowrap" id="dailyTable"></table>
         </div>
-      </div>
-    </details>
+      </details>
+    </div>
 
   </div>
 
@@ -331,6 +504,8 @@ const state = {
   vat: true,
   gran: 'day',
   chartMetric: 'spend',
+  viewMode: 'all', // 'all' | 'tabs'
+  activeSection: 'overview',
   openDropdown: null,
   sortChannel: { key: 'spend', dir: -1 },
   sortFunnel: { key: 'spend', dir: -1 },
@@ -574,6 +749,65 @@ function initControls() {
 
   document.getElementById('chartMetric').addEventListener('change', e => { state.chartMetric = e.target.value; render(); });
 
+  // Навигация по разделам и режим «Вся лента / По вкладкам»
+  const setActiveNavUI = secName => {
+    state.activeSection = secName;
+    document.querySelectorAll('#sectionNav [data-nav]').forEach(btn => {
+      btn.classList.toggle('nav-pill-active', btn.dataset.nav === secName);
+    });
+    document.querySelectorAll('[data-section]').forEach(el => {
+      const show = state.viewMode === 'all' || el.dataset.section === secName;
+      el.classList.toggle('section-hidden', !show);
+    });
+    if (state.viewMode === 'tabs' && secName === 'daily') {
+      const det = document.getElementById('dailyDetails');
+      if (det) det.open = true;
+    }
+  };
+
+  const syncViewModeUI = () => {
+    document.getElementById('viewAllBtn').className = 'px-3 py-1 rounded-lg transition-all ' + (state.viewMode === 'all' ? 'font-semibold pill-black' : 'font-medium text-[#6B7280]');
+    document.getElementById('viewTabsBtn').className = 'px-3 py-1 rounded-lg transition-all ' + (state.viewMode === 'tabs' ? 'font-semibold pill-black' : 'font-medium text-[#6B7280]');
+    setActiveNavUI(state.activeSection);
+  };
+
+  document.getElementById('viewAllBtn').addEventListener('click', () => { state.viewMode = 'all'; syncViewModeUI(); });
+  document.getElementById('viewTabsBtn').addEventListener('click', () => { state.viewMode = 'tabs'; syncViewModeUI(); });
+
+  document.querySelectorAll('#sectionNav [data-nav]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.nav;
+      setActiveNavUI(target);
+      if (state.viewMode === 'all') {
+        const el = document.getElementById('sec-' + target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Автоподсветка активного раздела при скролле в режиме «Вся лента»
+  let scrollTicking = false;
+  window.addEventListener('scroll', () => {
+    if (state.viewMode !== 'all' || scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+      const sections = [...document.querySelectorAll('[data-section]')];
+      let current = sections[0]?.dataset.section || 'overview';
+      for (const sec of sections) {
+        if (sec.getBoundingClientRect().top <= 140) current = sec.dataset.section;
+      }
+      if (current !== state.activeSection) {
+        state.activeSection = current;
+        document.querySelectorAll('#sectionNav [data-nav]').forEach(btn => {
+          btn.classList.toggle('nav-pill-active', btn.dataset.nav === current);
+        });
+      }
+      scrollTicking = false;
+    });
+  }, { passive: true });
+
   document.addEventListener('click', () => {
     if (state.openDropdown !== null) {
       state.openDropdown = null;
@@ -582,6 +816,7 @@ function initControls() {
   });
 
   syncInputs();
+  syncViewModeUI();
 }
 
 function syncInputs() {
@@ -957,19 +1192,31 @@ function renderSummaryTable(tableId, rows, sortState, cols) {
     return t;
   }, { plan:0, spend:0, leads:0, wSpend:0, web:0, mk:0, w60:0, orders:0, sales:0, rev:0 });
 
-  const thead = `<thead class="border-b border-[#EEF1F6] text-[#6B7280]"><tr>` +
+  // Определяем границы групп колонок: Трафик/Бюджет | Воронка | Продажи и KPI
+  const groupStarts = new Set(['plan', 'web', 'orders']);
+  const dimCount = cols.findIndex(c => c.key === 'plan');
+  const groupHeaderRow = dimCount > 0 ? `<tr class="bg-[#F8FAFC] border-b border-[#E6EBF3] text-[10px] uppercase tracking-wider font-semibold text-[#64748B]">
+    <th colspan="${dimCount}" class="py-1.5 px-3 text-left sticky left-0 z-10 bg-[#F8FAFC]">Срез</th>
+    <th colspan="5" class="py-1.5 px-3 text-center col-group-sep">Трафик и бюджет</th>
+    <th colspan="3" class="py-1.5 px-3 text-center col-group-sep">Воронка (SCAN)</th>
+    <th colspan="6" class="py-1.5 px-3 text-center col-group-sep">Продажи и окупаемость</th>
+  </tr>` : '';
+
+  const thead = `<thead>${groupHeaderRow}<tr class="bg-[#F1F5FA] border-b-2 border-[#DCE3EE] text-[#475569]">` +
     cols.map((c, idx) => {
       const arrow = sortState.key === c.key ? (sortState.dir > 0 ? ' ↑' : ' ↓') : '';
-      const stickyCls = idx === 0 ? 'sticky left-0 z-10 bg-white' : '';
-      return `<th data-sort="${c.key}" class="sortable py-3 px-3 font-medium ${stickyCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.label}${arrow}</th>`;
+      const stickyCls = idx === 0 ? 'sticky left-0 z-10 bg-[#F1F5FA]' : '';
+      const sepCls = groupStarts.has(c.key) ? 'col-group-sep' : '';
+      return `<th data-sort="${c.key}" class="sortable py-2.5 px-3 font-semibold ${stickyCls} ${sepCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.label}${arrow}</th>`;
     }).join('') + `</tr></thead>`;
 
-  const tbody = `<tbody class="divide-y divide-[#F1F4F8]">` +
+  const tbody = `<tbody class="divide-y divide-[#EEF2F7]">` +
     (sorted.length ? sorted.map(r =>
       `<tr class="transition-colors">` +
       cols.map((c, idx) => {
         const stickyCls = idx === 0 ? 'sticky-col sticky left-0 bg-white font-semibold text-[#111315]' : '';
-        return `<td class="py-3 px-3 ${stickyCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.fmt(r)}</td>`;
+        const sepCls = groupStarts.has(c.key) ? 'col-group-sep' : '';
+        return `<td class="py-3 px-3 ${stickyCls} ${sepCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.fmt(r)}</td>`;
       }).join('') +
       `</tr>`
     ).join('') : `<tr><td colspan="${cols.length}" class="py-8 text-center text-[#6B7280]">Нет данных по выбранным фильтрам</td></tr>`) +
@@ -986,10 +1233,11 @@ function renderSummaryTable(tableId, rows, sortState, cols) {
     rev: tot.rev, roas: safeDiv(tot.rev, baseTotSpend),
   };
 
-  const tfoot = sorted.length ? `<tfoot class="border-t-2 border-[#E5E9F0] font-bold bg-[#F4F6F9] text-[#111315]"><tr>` +
+  const tfoot = sorted.length ? `<tfoot class="border-t-2 border-[#111315] font-bold bg-[#EDF1F7] text-[#111315]"><tr>` +
     cols.map((c, idx) => {
-      const stickyCls = idx === 0 ? 'sticky-col sticky left-0 bg-[#F4F6F9]' : '';
-      return `<td class="py-3 px-3 ${stickyCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.fmt(totRow)}</td>`;
+      const stickyCls = idx === 0 ? 'sticky-col sticky left-0 bg-[#EDF1F7]' : '';
+      const sepCls = groupStarts.has(c.key) ? 'col-group-sep' : '';
+      return `<td class="py-3 px-3 ${stickyCls} ${sepCls} ${c.align === 'left' ? 'text-left' : 'text-right'}">${c.fmt(totRow)}</td>`;
     }).join('') +
     `</tr></tfoot>` : '';
 
