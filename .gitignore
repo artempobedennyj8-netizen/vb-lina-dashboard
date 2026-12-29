@@ -1,0 +1,15 @@
+.env
+.scan_token_cache.json
+__pycache__/
+*.pyc
+.DS_Store
+raw/*.log
+raw/scan_vk_camp_sample.json
+raw/scan_vk_dec_med_term.json
+raw/scan_vk_dec_offer_tags.json
+raw/scan_vk_dec_tag.json
+raw/scan_vk_dec_term.json
+raw/scan_vk_dec_term_title.json
+raw/scan_vk_dec_weekly.json
+raw/scan_vk_term.json
+raw/scan_vk_url_sample.json

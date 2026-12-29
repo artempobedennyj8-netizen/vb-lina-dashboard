@@ -1,0 +1,59 @@
+name: Update & Deploy Dashboard (VK)
+
+on:
+  schedule:
+    # 08:00 и 17:00 по Москве (UTC+3)
+    - cron: '0 5 * * *'
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+  push:
+    branches: ['main']
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync Google Sheets & SCAN and build dashboard
+        env:
+          TZ: Europe/Moscow
+          SCAN_LOGIN: ${{ secrets.SCAN_LOGIN }}
+          SCAN_PASSWORD: ${{ secrets.SCAN_PASSWORD }}
+        run: |
+          if [ -n "$SCAN_LOGIN" ] && [ -n "$SCAN_PASSWORD" ]; then
+            python3 sync_and_build.py --sync-all
+          else
+            echo "SCAN_LOGIN / SCAN_PASSWORD secrets not set yet — syncing Google Sheets only"
+            python3 sync_and_build.py --sync
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
