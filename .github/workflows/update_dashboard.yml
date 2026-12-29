@@ -1,4 +1,4 @@
-name: Update & Deploy Dashboard (VK)
+name: Update & Deploy Dashboard (VK, Yandex, OK)
 
 on:
   schedule:

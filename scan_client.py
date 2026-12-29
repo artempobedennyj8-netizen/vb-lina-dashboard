@@ -172,7 +172,7 @@ def fetch_table_tree(
     return results
 
 
-# Маппинг ВК: utm_term -> Таргетолог (подтверждено Артёмом)
+# Маппинг ВК / ОК: utm_term -> Таргетолог (подтверждено Артёмом)
 VK_TERM_TO_SPEC = {
     "20": "Наташа",
     "29": "Алиса",
@@ -182,14 +182,21 @@ VK_TERM_TO_SPEC = {
     "13": "Аня",
 }
 
-# Маппинг ВК: reg_title (входная регистрация GC) -> Воронка в дашборде
-# «Участник вебинара» -> Сенлер
-# «Участник вводного урока "Менеджер WILDBERRIES"» -> Сайт (посадка Авито)
-# «Участник вводного урока "Стажировка менеджера Wildberries"» -> ВБ менеджер старт (Стажировка)
-VK_TITLE_TO_FUNNEL = {
-    'Участник вебинара "Менеджер WILDBERRIES"': "Сенлер",
-    'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
-    'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер старт",
+# Маппинг reg_title (входная регистрация GC) -> Воронка в дашборде по каналу
+TITLE_TO_FUNNEL_BY_CHANNEL = {
+    "ВК": {
+        'Участник вебинара "Менеджер WILDBERRIES"': "Сенлер",
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер старт",
+    },
+    "Яндекс": {
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер (стажировка)",
+    },
+    "ОК": {
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер (стажировка)",
+    },
 }
 
 WEEKS_BY_MONTH = {
@@ -209,10 +216,22 @@ WEEKS_BY_MONTH = {
 }
 
 
-def sync_vk_weekly(token: str, months: list[str], out_path: Path) -> dict:
-    """Выгружает выбранные месяцы по неделям для ВК (reg_utm_source x reg_utm_term x reg_title)."""
+def resolve_channel_and_spec(src: str, term: str) -> tuple[str | None, str | None]:
+    s = src.lower()
+    if s.startswith("vk"):
+        return "ВК", VK_TERM_TO_SPEC.get(term)
+    if s.startswith("yandex"):
+        return "Яндекс", "Андрей"
+    if s.startswith("ok"):
+        return "ОК", VK_TERM_TO_SPEC.get(term)
+    return None, None
+
+
+def sync_scan_weekly(token: str, months: list[str], out_path: Path, allowed_channels: set[str] | None = None) -> dict:
+    """Выгружает выбранные месяцы по неделям из SCAN для ВК, Яндекс и ОК (reg_utm_source x reg_utm_term x reg_title)."""
     from collections import defaultdict
 
+    allowed = allowed_channels or {"ВК", "Яндекс", "ОК"}
     weeks_out = []
     target_weeks = []
     for mo in months:
@@ -237,17 +256,15 @@ def sync_vk_weekly(token: str, months: list[str], out_path: Path) -> dict:
             "sales": 0.0,
             "revenue": 0.0,
         })
-        depth_by_spec = defaultdict(lambda: {"mk_wb": 0.0, "w60_wb": 0.0, "w60_stage": 0.0})
+        depth_by_ch_spec = defaultdict(lambda: {"mk_wb": 0.0, "w60_wb": 0.0, "w60_stage": 0.0})
 
         for r in raw_rows:
             parts = str(r.get("group") or "").split(" > ", 2)
             if len(parts) < 3:
                 continue
             src, term, title = parts[0].strip(), parts[1].strip(), parts[2].strip()
-            if not src.lower().startswith("vk"):
-                continue
-            spec = VK_TERM_TO_SPEC.get(term)
-            if not spec:
+            channel, spec = resolve_channel_and_spec(src, term)
+            if not channel or channel not in allowed or not spec:
                 continue
 
             users = float(r.get("users_count") or 0)
@@ -255,39 +272,40 @@ def sync_vk_weekly(token: str, months: list[str], out_path: Path) -> dict:
             sales = float(r.get("payments_count") or 0)
             rev = float(r.get("payments_sum") or 0)
 
-            funnel = VK_TITLE_TO_FUNNEL.get(title)
+            funnel = TITLE_TO_FUNNEL_BY_CHANNEL.get(channel, {}).get(title)
             if funnel:
-                b = agg[(funnel, spec)]
+                b = agg[(channel, funnel, spec)]
                 b["web_regs"] += users
                 b["orders"] += orders
                 b["sales"] += sales
                 b["revenue"] += rev
             elif title == "Менеджер WILDBERRIES - с нуля до результата":
-                depth_by_spec[spec]["mk_wb"] += users
+                depth_by_ch_spec[(channel, spec)]["mk_wb"] += users
             elif title == "Прошел 60% курса WB":
-                depth_by_spec[spec]["w60_wb"] += users
+                depth_by_ch_spec[(channel, spec)]["w60_wb"] += users
             elif title == "Прошел 60% курса (Стажировка)":
-                depth_by_spec[spec]["w60_stage"] += users
+                depth_by_ch_spec[(channel, spec)]["w60_stage"] += users
 
-        for spec, d_vals in depth_by_spec.items():
-            if d_vals["w60_stage"] > 0 and ("ВБ менеджер старт", spec) in agg:
-                agg[("ВБ менеджер старт", spec)]["watched_60"] += round(d_vals["w60_stage"], 2)
-            wb_funnels = [fn for fn in ("Сенлер", "Сайт") if (fn, spec) in agg]
-            tot_u = sum(agg[(fn, spec)]["web_regs"] for fn in wb_funnels)
+        for (channel, spec), d_vals in depth_by_ch_spec.items():
+            stage_fn = "ВБ менеджер старт" if channel == "ВК" else "ВБ менеджер (стажировка)"
+            if d_vals["w60_stage"] > 0 and (channel, stage_fn, spec) in agg:
+                agg[(channel, stage_fn, spec)]["watched_60"] += round(d_vals["w60_stage"], 2)
+            wb_funnels = [fn for fn in ("Сенлер", "Сайт") if (channel, fn, spec) in agg]
+            tot_u = sum(agg[(channel, fn, spec)]["web_regs"] for fn in wb_funnels)
             if tot_u > 0:
                 for fn in wb_funnels:
-                    share = agg[(fn, spec)]["web_regs"] / tot_u
-                    agg[(fn, spec)]["mk_regs"] += round(d_vals["mk_wb"] * share, 2)
-                    agg[(fn, spec)]["watched_60"] += round(d_vals["w60_wb"] * share, 2)
+                    share = agg[(channel, fn, spec)]["web_regs"] / tot_u
+                    agg[(channel, fn, spec)]["mk_regs"] += round(d_vals["mk_wb"] * share, 2)
+                    agg[(channel, fn, spec)]["watched_60"] += round(d_vals["w60_wb"] * share, 2)
 
-        for (funnel, spec), m in sorted(agg.items()):
+        for (channel, funnel, spec), m in sorted(agg.items()):
             weeks_out.append({
                 "period_id": w["id"],
                 "period_label": w["label"],
                 "start_date": w["start"],
                 "end_date": w["end"],
                 "month": w["month"],
-                "channel": "ВК",
+                "channel": channel,
                 "funnel": funnel,
                 "specialist": spec,
                 "web_regs": round(m["web_regs"], 2),
@@ -302,7 +320,7 @@ def sync_vk_weekly(token: str, months: list[str], out_path: Path) -> dict:
         "source": "scan_analytics",
         "school_id": 641,
         "months": months,
-        "channel": "ВК",
+        "channels": sorted(allowed),
         "records": weeks_out,
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -312,6 +330,7 @@ def sync_vk_weekly(token: str, months: list[str], out_path: Path) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(description="Выгрузка отчёта из SCAN analytics по API")
+    parser.add_argument("--sync-all", action="store_true", help="Выгрузить ноябрь и декабрь по ВК, Яндексу и ОК для дашборда")
     parser.add_argument("--sync-vk", action="store_true", help="Выгрузить ноябрь и декабрь по ВК для дашборда")
     parser.add_argument("--sync-dec-vk", action="store_true", help="Выгрузить только декабрь по ВК для дашборда")
     parser.add_argument("--from", dest="date_from", help="Дата начала YYYY-MM-DD")
@@ -337,21 +356,29 @@ def main():
     token = login_and_get_token(login, password)
     print("   OK, токен получен.")
 
-    if args.sync_vk or args.sync_dec_vk:
-        months = ["2026-11", "2026-12"] if args.sync_vk else ["2026-12"]
-        out_path = RAW_DIR / "scan_vk_weekly.json"
-        print(f"2. Выгрузка ВК из SCAN за {months} (Сенлер / Сайт / ВБ менеджер старт)...")
-        data = sync_vk_weekly(token, months, out_path)
+    if args.sync_all or args.sync_vk or args.sync_dec_vk:
+        months = ["2026-12"] if args.sync_dec_vk else ["2026-11", "2026-12"]
+        if args.sync_all:
+            channels = {"ВК", "Яндекс", "ОК"}
+            out_path = RAW_DIR / "scan_weekly.json"
+        else:
+            channels = {"ВК"}
+            out_path = RAW_DIR / "scan_vk_weekly.json"
+        print(f"2. Выгрузка из SCAN за {months} по каналам {sorted(channels)}...")
+        data = sync_scan_weekly(token, months, out_path, allowed_channels=channels)
         recs = data["records"]
         print(f"3. Готово! Сохранено {len(recs)} недельных записей -> {out_path}")
-        for mo in months:
-            mr = [r for r in recs if r["month"] == mo]
-            print(
-                f"   {mo}: юзеры={sum(r['web_regs'] for r in mr):,.0f} | "
-                f"заказы={sum(r['orders'] for r in mr):,.0f} | "
-                f"оплаты={sum(r['sales'] for r in mr):,.0f} | "
-                f"выручка={sum(r['revenue'] for r in mr):,.0f} ₽"
-            )
+        for ch in sorted(channels):
+            for mo in months:
+                mr = [r for r in recs if r["month"] == mo and r["channel"] == ch]
+                if not mr:
+                    continue
+                print(
+                    f"   {ch:6s} | {mo}: юзеры={sum(r['web_regs'] for r in mr):,.0f} | "
+                    f"заказы={sum(r['orders'] for r in mr):,.0f} | "
+                    f"оплаты={sum(r['sales'] for r in mr):,.0f} | "
+                    f"выручка={sum(r['revenue'] for r in mr):,.0f} ₽"
+                )
         return
 
     if not args.date_from or not args.date_to:

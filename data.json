@@ -1,12 +1,15 @@
 {
   "project": "ВБ Лина",
-  "updated_at": "29.12.2026 12:15",
+  "updated_at": "29.12.2026 13:36",
   "vat_rate": 1.22,
   "meta": {
     "channels": [
-      "ВК"
+      "ВК",
+      "ОК",
+      "Яндекс"
     ],
     "funnels": [
+      "ВБ менеджер (стажировка)",
       "ВБ менеджер старт",
       "Вводный урок",
       "Сайт",
@@ -16,6 +19,7 @@
     "specialists": [
       "Алина",
       "Алиса",
+      "Андрей",
       "Аня",
       "Инна",
       "Наташа",
@@ -27,6 +31,17 @@
   },
   "daily": [
     {
+      "date": "2026-01-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 4425,
+      "clicks": 41,
+      "leads": 4,
+      "spend_vat": 3871.0,
+      "spend_no_vat": 3172.95
+    },
+    {
       "date": "2026-01-02",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -36,6 +51,17 @@
       "leads": 179,
       "spend_vat": 23186.46,
       "spend_no_vat": 19005.3
+    },
+    {
+      "date": "2026-01-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 3355,
+      "clicks": 36,
+      "leads": 3,
+      "spend_vat": 3452.0,
+      "spend_no_vat": 2829.51
     },
     {
       "date": "2026-01-03",
@@ -49,6 +75,17 @@
       "spend_no_vat": 16250.98
     },
     {
+      "date": "2026-01-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 5477,
+      "clicks": 49,
+      "leads": 4,
+      "spend_vat": 2112.0,
+      "spend_no_vat": 1731.15
+    },
+    {
       "date": "2026-01-04",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -58,6 +95,17 @@
       "leads": 189,
       "spend_vat": 19820.98,
       "spend_no_vat": 16246.7
+    },
+    {
+      "date": "2026-01-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11967,
+      "clicks": 98,
+      "leads": 3,
+      "spend_vat": 2883.0,
+      "spend_no_vat": 2363.11
     },
     {
       "date": "2026-01-05",
@@ -269,6 +317,17 @@
       "spend_no_vat": 36546.0
     },
     {
+      "date": "2026-01-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 274,
+      "clicks": 12,
+      "leads": 1,
+      "spend_vat": 35.0,
+      "spend_no_vat": 28.69
+    },
+    {
       "date": "2026-01-23",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -289,6 +348,17 @@
       "leads": 280,
       "spend_vat": 47565.36,
       "spend_no_vat": 38988.0
+    },
+    {
+      "date": "2026-01-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13872,
+      "clicks": 463,
+      "leads": 22,
+      "spend_vat": 2070.0,
+      "spend_no_vat": 1696.72
     },
     {
       "date": "2026-01-24",
@@ -313,6 +383,17 @@
       "spend_no_vat": 39067.0
     },
     {
+      "date": "2026-01-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 17077,
+      "clicks": 435,
+      "leads": 24,
+      "spend_vat": 2326.0,
+      "spend_no_vat": 1906.56
+    },
+    {
       "date": "2026-01-25",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -333,6 +414,17 @@
       "leads": 323,
       "spend_vat": 48398.62,
       "spend_no_vat": 39671.0
+    },
+    {
+      "date": "2026-01-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 16015,
+      "clicks": 453,
+      "leads": 50,
+      "spend_vat": 3731.0,
+      "spend_no_vat": 3058.2
     },
     {
       "date": "2026-01-26",
@@ -357,6 +449,17 @@
       "spend_no_vat": 42525.0
     },
     {
+      "date": "2026-01-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9867,
+      "clicks": 224,
+      "leads": 27,
+      "spend_vat": 1742.0,
+      "spend_no_vat": 1427.87
+    },
+    {
       "date": "2026-01-27",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -377,6 +480,17 @@
       "leads": 313,
       "spend_vat": 55114.72,
       "spend_no_vat": 45176.0
+    },
+    {
+      "date": "2026-01-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8825,
+      "clicks": 235,
+      "leads": 40,
+      "spend_vat": 2430.0,
+      "spend_no_vat": 1991.8
     },
     {
       "date": "2026-01-28",
@@ -401,6 +515,17 @@
       "spend_no_vat": 45533.0
     },
     {
+      "date": "2026-01-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6390,
+      "clicks": 161,
+      "leads": 24,
+      "spend_vat": 1857.0,
+      "spend_no_vat": 1522.13
+    },
+    {
       "date": "2026-01-29",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -421,6 +546,17 @@
       "leads": 305,
       "spend_vat": 54618.18,
       "spend_no_vat": 44769.0
+    },
+    {
+      "date": "2026-01-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8860,
+      "clicks": 188,
+      "leads": 29,
+      "spend_vat": 1966.0,
+      "spend_no_vat": 1611.48
     },
     {
       "date": "2026-01-30",
@@ -445,6 +581,17 @@
       "spend_no_vat": 51984.0
     },
     {
+      "date": "2026-01-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12838,
+      "clicks": 179,
+      "leads": 23,
+      "spend_vat": 2018.0,
+      "spend_no_vat": 1654.1
+    },
+    {
       "date": "2026-01-31",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -467,6 +614,17 @@
       "spend_no_vat": 54314.0
     },
     {
+      "date": "2026-01-31",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 27144,
+      "clicks": 289,
+      "leads": 32,
+      "spend_vat": 2940.0,
+      "spend_no_vat": 2409.84
+    },
+    {
       "date": "2026-02-01",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -476,6 +634,17 @@
       "leads": 353,
       "spend_vat": 66769.53,
       "spend_no_vat": 54729.12
+    },
+    {
+      "date": "2026-02-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 25470,
+      "clicks": 281,
+      "leads": 38,
+      "spend_vat": 3305.0,
+      "spend_no_vat": 2709.02
     },
     {
       "date": "2026-02-02",
@@ -489,6 +658,17 @@
       "spend_no_vat": 52723.71
     },
     {
+      "date": "2026-02-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 15921,
+      "clicks": 183,
+      "leads": 18,
+      "spend_vat": 2043.0,
+      "spend_no_vat": 1674.59
+    },
+    {
       "date": "2026-02-03",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -498,6 +678,17 @@
       "leads": 314,
       "spend_vat": 71467.67,
       "spend_no_vat": 58580.06
+    },
+    {
+      "date": "2026-02-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 14539,
+      "clicks": 206,
+      "leads": 28,
+      "spend_vat": 2629.0,
+      "spend_no_vat": 2154.92
     },
     {
       "date": "2026-02-04",
@@ -511,6 +702,17 @@
       "spend_no_vat": 63818.9
     },
     {
+      "date": "2026-02-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13371,
+      "clicks": 158,
+      "leads": 24,
+      "spend_vat": 2280.0,
+      "spend_no_vat": 1868.85
+    },
+    {
       "date": "2026-02-05",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -520,6 +722,17 @@
       "leads": 375,
       "spend_vat": 77476.44,
       "spend_no_vat": 63505.28
+    },
+    {
+      "date": "2026-02-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11566,
+      "clicks": 179,
+      "leads": 30,
+      "spend_vat": 2672.0,
+      "spend_no_vat": 2190.16
     },
     {
       "date": "2026-02-06",
@@ -533,6 +746,17 @@
       "spend_no_vat": 55128.98
     },
     {
+      "date": "2026-02-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9432,
+      "clicks": 152,
+      "leads": 31,
+      "spend_vat": 2528.0,
+      "spend_no_vat": 2072.13
+    },
+    {
       "date": "2026-02-07",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -542,6 +766,17 @@
       "leads": 322,
       "spend_vat": 61238.39,
       "spend_no_vat": 50195.4
+    },
+    {
+      "date": "2026-02-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7595,
+      "clicks": 119,
+      "leads": 17,
+      "spend_vat": 1866.0,
+      "spend_no_vat": 1529.51
     },
     {
       "date": "2026-02-08",
@@ -555,6 +790,17 @@
       "spend_no_vat": 78523.58
     },
     {
+      "date": "2026-02-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10840,
+      "clicks": 159,
+      "leads": 26,
+      "spend_vat": 2525.0,
+      "spend_no_vat": 2069.67
+    },
+    {
       "date": "2026-02-09",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -566,6 +812,17 @@
       "spend_no_vat": 63296.05
     },
     {
+      "date": "2026-02-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9921,
+      "clicks": 129,
+      "leads": 20,
+      "spend_vat": 2097.0,
+      "spend_no_vat": 1718.85
+    },
+    {
       "date": "2026-02-10",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -575,6 +832,17 @@
       "leads": 543,
       "spend_vat": 91967.22,
       "spend_no_vat": 75382.97
+    },
+    {
+      "date": "2026-02-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10234,
+      "clicks": 154,
+      "leads": 23,
+      "spend_vat": 2406.0,
+      "spend_no_vat": 1972.13
     },
     {
       "date": "2026-02-11",
@@ -599,6 +867,17 @@
       "spend_no_vat": 83829.58
     },
     {
+      "date": "2026-02-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13262,
+      "clicks": 161,
+      "leads": 20,
+      "spend_vat": 2784.0,
+      "spend_no_vat": 2281.97
+    },
+    {
       "date": "2026-02-12",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -619,6 +898,17 @@
       "leads": 423,
       "spend_vat": 87648.46,
       "spend_no_vat": 71843.0
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12641,
+      "clicks": 160,
+      "leads": 25,
+      "spend_vat": 2579.0,
+      "spend_no_vat": 2113.93
     },
     {
       "date": "2026-02-13",
@@ -643,6 +933,17 @@
       "spend_no_vat": 68872.42
     },
     {
+      "date": "2026-02-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10186,
+      "clicks": 149,
+      "leads": 24,
+      "spend_vat": 3112.0,
+      "spend_no_vat": 2550.82
+    },
+    {
       "date": "2026-02-14",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -663,6 +964,17 @@
       "leads": 345,
       "spend_vat": 69379.24,
       "spend_no_vat": 56868.23
+    },
+    {
+      "date": "2026-02-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9203,
+      "clicks": 142,
+      "leads": 17,
+      "spend_vat": 2844.33,
+      "spend_no_vat": 2331.42
     },
     {
       "date": "2026-02-15",
@@ -687,6 +999,17 @@
       "spend_no_vat": 63090.8
     },
     {
+      "date": "2026-02-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12916,
+      "clicks": 158,
+      "leads": 30,
+      "spend_vat": 3705.34,
+      "spend_no_vat": 3037.16
+    },
+    {
       "date": "2026-02-16",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -707,6 +1030,17 @@
       "leads": 442,
       "spend_vat": 97518.17,
       "spend_no_vat": 79932.93
+    },
+    {
+      "date": "2026-02-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8161,
+      "clicks": 92,
+      "leads": 15,
+      "spend_vat": 2144.25,
+      "spend_no_vat": 1757.58
     },
     {
       "date": "2026-02-17",
@@ -731,6 +1065,17 @@
       "spend_no_vat": 65812.69
     },
     {
+      "date": "2026-02-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9981,
+      "clicks": 118,
+      "leads": 23,
+      "spend_vat": 2926.43,
+      "spend_no_vat": 2398.71
+    },
+    {
       "date": "2026-02-18",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -753,6 +1098,17 @@
       "spend_no_vat": 54238.97
     },
     {
+      "date": "2026-02-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11598,
+      "clicks": 156,
+      "leads": 25,
+      "spend_vat": 3105.72,
+      "spend_no_vat": 2545.67
+    },
+    {
       "date": "2026-02-19",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -762,6 +1118,17 @@
       "leads": 305,
       "spend_vat": 70264.28,
       "spend_no_vat": 57593.67
+    },
+    {
+      "date": "2026-02-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10479,
+      "clicks": 150,
+      "leads": 25,
+      "spend_vat": 3362.13,
+      "spend_no_vat": 2755.84
     },
     {
       "date": "2026-02-20",
@@ -786,6 +1153,17 @@
       "spend_no_vat": 72187.02
     },
     {
+      "date": "2026-02-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9763,
+      "clicks": 106,
+      "leads": 24,
+      "spend_vat": 2736.26,
+      "spend_no_vat": 2242.84
+    },
+    {
       "date": "2026-02-21",
       "channel": "ВК",
       "funnel": "Вводный урок",
@@ -806,6 +1184,17 @@
       "leads": 355,
       "spend_vat": 101471.6,
       "spend_no_vat": 83173.44
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 15108,
+      "clicks": 143,
+      "leads": 21,
+      "spend_vat": 3438.65,
+      "spend_no_vat": 2818.57
     },
     {
       "date": "2026-02-22",
@@ -830,6 +1219,17 @@
       "spend_no_vat": 94612.94
     },
     {
+      "date": "2026-02-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 15373,
+      "clicks": 126,
+      "leads": 18,
+      "spend_vat": 2520.9,
+      "spend_no_vat": 2066.31
+    },
+    {
       "date": "2026-02-23",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -839,6 +1239,17 @@
       "leads": 471,
       "spend_vat": 96760.03,
       "spend_no_vat": 79311.5
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12022,
+      "clicks": 147,
+      "leads": 20,
+      "spend_vat": 3407.53,
+      "spend_no_vat": 2793.06
     },
     {
       "date": "2026-02-24",
@@ -852,6 +1263,17 @@
       "spend_no_vat": 103340.57
     },
     {
+      "date": "2026-02-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13143,
+      "clicks": 192,
+      "leads": 29,
+      "spend_vat": 3804.45,
+      "spend_no_vat": 3118.4
+    },
+    {
       "date": "2026-02-25",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -861,6 +1283,17 @@
       "leads": 700,
       "spend_vat": 146610.76,
       "spend_no_vat": 120172.75
+    },
+    {
+      "date": "2026-02-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 18669,
+      "clicks": 249,
+      "leads": 36,
+      "spend_vat": 5947.43,
+      "spend_no_vat": 4874.94
     },
     {
       "date": "2026-02-26",
@@ -874,6 +1307,17 @@
       "spend_no_vat": 89751.7
     },
     {
+      "date": "2026-02-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11309,
+      "clicks": 169,
+      "leads": 30,
+      "spend_vat": 3323.85,
+      "spend_no_vat": 2724.47
+    },
+    {
       "date": "2026-02-27",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -885,6 +1329,17 @@
       "spend_no_vat": 102755.4
     },
     {
+      "date": "2026-02-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6835,
+      "clicks": 133,
+      "leads": 28,
+      "spend_vat": 2629.67,
+      "spend_no_vat": 2155.47
+    },
+    {
       "date": "2026-02-28",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -894,6 +1349,17 @@
       "leads": 437,
       "spend_vat": 105026.46,
       "spend_no_vat": 86087.26
+    },
+    {
+      "date": "2026-02-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7872,
+      "clicks": 136,
+      "leads": 24,
+      "spend_vat": 2864.97,
+      "spend_no_vat": 2348.34
     },
     {
       "date": "2026-03-01",
@@ -918,6 +1384,17 @@
       "spend_no_vat": 92758.0
     },
     {
+      "date": "2026-03-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12925,
+      "clicks": 231,
+      "leads": 8,
+      "spend_vat": 4439.24,
+      "spend_no_vat": 3638.72
+    },
+    {
       "date": "2026-03-02",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -927,6 +1404,17 @@
       "leads": 495,
       "spend_vat": 103003.1,
       "spend_no_vat": 84428.77
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10454,
+      "clicks": 185,
+      "leads": 26,
+      "spend_vat": 3627.74,
+      "spend_no_vat": 2973.56
     },
     {
       "date": "2026-03-03",
@@ -940,6 +1428,17 @@
       "spend_no_vat": 81697.99
     },
     {
+      "date": "2026-03-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12508,
+      "clicks": 217,
+      "leads": 24,
+      "spend_vat": 4325.29,
+      "spend_no_vat": 3545.32
+    },
+    {
       "date": "2026-03-04",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -949,6 +1448,17 @@
       "leads": 350,
       "spend_vat": 75949.27,
       "spend_no_vat": 62253.5
+    },
+    {
+      "date": "2026-03-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13267,
+      "clicks": 197,
+      "leads": 26,
+      "spend_vat": 3348.83,
+      "spend_no_vat": 2744.94
     },
     {
       "date": "2026-03-05",
@@ -962,6 +1472,17 @@
       "spend_no_vat": 38128.0
     },
     {
+      "date": "2026-03-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 14528,
+      "clicks": 211,
+      "leads": 31,
+      "spend_vat": 4599.74,
+      "spend_no_vat": 3770.28
+    },
+    {
       "date": "2026-03-06",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -971,6 +1492,17 @@
       "leads": 185,
       "spend_vat": 43713.34,
       "spend_no_vat": 35830.61
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8838,
+      "clicks": 135,
+      "leads": 23,
+      "spend_vat": 3771.44,
+      "spend_no_vat": 3091.34
     },
     {
       "date": "2026-03-07",
@@ -984,6 +1516,17 @@
       "spend_no_vat": 27866.67
     },
     {
+      "date": "2026-03-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11142,
+      "clicks": 188,
+      "leads": 27,
+      "spend_vat": 3987.07,
+      "spend_no_vat": 3268.09
+    },
+    {
       "date": "2026-03-08",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -993,6 +1536,17 @@
       "leads": 159,
       "spend_vat": 34814.77,
       "spend_no_vat": 28536.7
+    },
+    {
+      "date": "2026-03-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 14158,
+      "clicks": 182,
+      "leads": 30,
+      "spend_vat": 5143.31,
+      "spend_no_vat": 4215.83
     },
     {
       "date": "2026-03-09",
@@ -1006,6 +1560,17 @@
       "spend_no_vat": 45245.23
     },
     {
+      "date": "2026-03-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11244,
+      "clicks": 167,
+      "leads": 33,
+      "spend_vat": 4498.09,
+      "spend_no_vat": 3686.96
+    },
+    {
       "date": "2026-03-10",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -1015,6 +1580,17 @@
       "leads": 348,
       "spend_vat": 60072.23,
       "spend_no_vat": 49239.53
+    },
+    {
+      "date": "2026-03-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13264,
+      "clicks": 181,
+      "leads": 30,
+      "spend_vat": 3857.33,
+      "spend_no_vat": 3161.75
     },
     {
       "date": "2026-03-11",
@@ -1028,6 +1604,17 @@
       "spend_no_vat": 50197.27
     },
     {
+      "date": "2026-03-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11931,
+      "clicks": 206,
+      "leads": 26,
+      "spend_vat": 3943.31,
+      "spend_no_vat": 3232.22
+    },
+    {
       "date": "2026-03-12",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -1037,6 +1624,17 @@
       "leads": 417,
       "spend_vat": 70288.37,
       "spend_no_vat": 57613.42
+    },
+    {
+      "date": "2026-03-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 4322,
+      "clicks": 93,
+      "leads": 18,
+      "spend_vat": 2011.89,
+      "spend_no_vat": 1649.09
     },
     {
       "date": "2026-03-13",
@@ -2953,6 +3551,17 @@
       "spend_no_vat": 66601.13
     },
     {
+      "date": "2026-09-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12,
+      "clicks": 1,
+      "leads": 1,
+      "spend_vat": 73.22,
+      "spend_no_vat": 60.02
+    },
+    {
       "date": "2026-09-03",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -2962,6 +3571,17 @@
       "leads": 265,
       "spend_vat": 63084.94,
       "spend_no_vat": 51708.97
+    },
+    {
+      "date": "2026-09-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6993,
+      "clicks": 99,
+      "leads": 6,
+      "spend_vat": 1058.38,
+      "spend_no_vat": 867.52
     },
     {
       "date": "2026-09-04",
@@ -2975,6 +3595,28 @@
       "spend_no_vat": 66324.47
     },
     {
+      "date": "2026-09-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 22809,
+      "clicks": 99,
+      "leads": 15,
+      "spend_vat": 1576.3,
+      "spend_no_vat": 1292.05
+    },
+    {
+      "date": "2026-09-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7725,
+      "clicks": 102,
+      "leads": 8,
+      "spend_vat": 1808.76,
+      "spend_no_vat": 1482.59
+    },
+    {
       "date": "2026-09-05",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -2984,6 +3626,28 @@
       "leads": 298,
       "spend_vat": 80111.54,
       "spend_no_vat": 65665.2
+    },
+    {
+      "date": "2026-09-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 23918,
+      "clicks": 115,
+      "leads": 17,
+      "spend_vat": 2884.75,
+      "spend_no_vat": 2364.55
+    },
+    {
+      "date": "2026-09-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13918,
+      "clicks": 244,
+      "leads": 15,
+      "spend_vat": 2851.65,
+      "spend_no_vat": 2337.42
     },
     {
       "date": "2026-09-06",
@@ -2997,6 +3661,28 @@
       "spend_no_vat": 65252.67
     },
     {
+      "date": "2026-09-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 10302,
+      "clicks": 66,
+      "leads": 6,
+      "spend_vat": 1602.23,
+      "spend_no_vat": 1313.3
+    },
+    {
+      "date": "2026-09-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 30745,
+      "clicks": 362,
+      "leads": 12,
+      "spend_vat": 3185.05,
+      "spend_no_vat": 2610.7
+    },
+    {
       "date": "2026-09-07",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3006,6 +3692,28 @@
       "leads": 391,
       "spend_vat": 83573.88,
       "spend_no_vat": 68503.18
+    },
+    {
+      "date": "2026-09-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 7887,
+      "clicks": 51,
+      "leads": 7,
+      "spend_vat": 1481.26,
+      "spend_no_vat": 1214.15
+    },
+    {
+      "date": "2026-09-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 34650,
+      "clicks": 501,
+      "leads": 10,
+      "spend_vat": 2435.29,
+      "spend_no_vat": 1996.14
     },
     {
       "date": "2026-09-08",
@@ -3019,6 +3727,28 @@
       "spend_no_vat": 68566.08
     },
     {
+      "date": "2026-09-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 29721,
+      "clicks": 201,
+      "leads": 17,
+      "spend_vat": 3292.79,
+      "spend_no_vat": 2699.01
+    },
+    {
+      "date": "2026-09-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 17495,
+      "clicks": 277,
+      "leads": 18,
+      "spend_vat": 2433.54,
+      "spend_no_vat": 1994.7
+    },
+    {
       "date": "2026-09-09",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3028,6 +3758,28 @@
       "leads": 480,
       "spend_vat": 99561.52,
       "spend_no_vat": 81607.8
+    },
+    {
+      "date": "2026-09-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 38029,
+      "clicks": 224,
+      "leads": 11,
+      "spend_vat": 2342.4,
+      "spend_no_vat": 1920.0
+    },
+    {
+      "date": "2026-09-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6230,
+      "clicks": 98,
+      "leads": 8,
+      "spend_vat": 2213.56,
+      "spend_no_vat": 1814.39
     },
     {
       "date": "2026-09-10",
@@ -3052,6 +3804,28 @@
       "spend_no_vat": 2567.82
     },
     {
+      "date": "2026-09-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 31178,
+      "clicks": 231,
+      "leads": 5,
+      "spend_vat": 2101.77,
+      "spend_no_vat": 1722.76
+    },
+    {
+      "date": "2026-09-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6891,
+      "clicks": 135,
+      "leads": 21,
+      "spend_vat": 3537.71,
+      "spend_no_vat": 2899.76
+    },
+    {
       "date": "2026-09-11",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3072,6 +3846,28 @@
       "leads": 14,
       "spend_vat": 4718.06,
       "spend_no_vat": 3867.26
+    },
+    {
+      "date": "2026-09-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 22768,
+      "clicks": 170,
+      "leads": 2,
+      "spend_vat": 1219.61,
+      "spend_no_vat": 999.68
+    },
+    {
+      "date": "2026-09-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9789,
+      "clicks": 190,
+      "leads": 32,
+      "spend_vat": 5517.63,
+      "spend_no_vat": 4522.65
     },
     {
       "date": "2026-09-12",
@@ -3096,6 +3892,28 @@
       "spend_no_vat": 2793.71
     },
     {
+      "date": "2026-09-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 22268,
+      "clicks": 166,
+      "leads": 1,
+      "spend_vat": 810.9,
+      "spend_no_vat": 664.67
+    },
+    {
+      "date": "2026-09-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7028,
+      "clicks": 153,
+      "leads": 15,
+      "spend_vat": 3941.2,
+      "spend_no_vat": 3230.49
+    },
+    {
       "date": "2026-09-13",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3116,6 +3934,28 @@
       "leads": 11,
       "spend_vat": 2757.65,
       "spend_no_vat": 2260.37
+    },
+    {
+      "date": "2026-09-13",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 34480,
+      "clicks": 234,
+      "leads": 7,
+      "spend_vat": 1450.64,
+      "spend_no_vat": 1189.05
+    },
+    {
+      "date": "2026-09-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9849,
+      "clicks": 199,
+      "leads": 17,
+      "spend_vat": 5455.91,
+      "spend_no_vat": 4472.06
     },
     {
       "date": "2026-09-14",
@@ -3140,6 +3980,28 @@
       "spend_no_vat": 514.59
     },
     {
+      "date": "2026-09-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 8926,
+      "clicks": 51,
+      "leads": 4,
+      "spend_vat": 511.91,
+      "spend_no_vat": 419.6
+    },
+    {
+      "date": "2026-09-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9286,
+      "clicks": 198,
+      "leads": 24,
+      "spend_vat": 4980.16,
+      "spend_no_vat": 4082.1
+    },
+    {
       "date": "2026-09-15",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3160,6 +4022,28 @@
       "leads": 5,
       "spend_vat": 1334.85,
       "spend_no_vat": 1094.14
+    },
+    {
+      "date": "2026-09-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 12824,
+      "clicks": 72,
+      "leads": 0,
+      "spend_vat": 608.88,
+      "spend_no_vat": 499.08
+    },
+    {
+      "date": "2026-09-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10191,
+      "clicks": 167,
+      "leads": 29,
+      "spend_vat": 4192.06,
+      "spend_no_vat": 3436.11
     },
     {
       "date": "2026-09-16",
@@ -3184,6 +4068,17 @@
       "spend_no_vat": 5515.45
     },
     {
+      "date": "2026-09-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 14775,
+      "clicks": 261,
+      "leads": 35,
+      "spend_vat": 5918.72,
+      "spend_no_vat": 4851.41
+    },
+    {
       "date": "2026-09-17",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3204,6 +4099,17 @@
       "leads": 38,
       "spend_vat": 8558.64,
       "spend_no_vat": 7015.28
+    },
+    {
+      "date": "2026-09-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 15220,
+      "clicks": 281,
+      "leads": 22,
+      "spend_vat": 7124.93,
+      "spend_no_vat": 5840.11
     },
     {
       "date": "2026-09-18",
@@ -3228,6 +4134,17 @@
       "spend_no_vat": 6231.08
     },
     {
+      "date": "2026-09-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 19408,
+      "clicks": 352,
+      "leads": 37,
+      "spend_vat": 7908.99,
+      "spend_no_vat": 6482.78
+    },
+    {
       "date": "2026-09-19",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3248,6 +4165,17 @@
       "leads": 17,
       "spend_vat": 5005.41,
       "spend_no_vat": 4102.8
+    },
+    {
+      "date": "2026-09-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 16504,
+      "clicks": 323,
+      "leads": 35,
+      "spend_vat": 7447.7,
+      "spend_no_vat": 6104.67
     },
     {
       "date": "2026-09-20",
@@ -3272,6 +4200,17 @@
       "spend_no_vat": 2975.43
     },
     {
+      "date": "2026-09-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 14147,
+      "clicks": 321,
+      "leads": 32,
+      "spend_vat": 7672.29,
+      "spend_no_vat": 6288.76
+    },
+    {
       "date": "2026-09-21",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3292,6 +4231,17 @@
       "leads": 11,
       "spend_vat": 1848.74,
       "spend_no_vat": 1515.36
+    },
+    {
+      "date": "2026-09-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 17448,
+      "clicks": 326,
+      "leads": 34,
+      "spend_vat": 8118.59,
+      "spend_no_vat": 6654.58
     },
     {
       "date": "2026-09-22",
@@ -3316,6 +4266,17 @@
       "spend_no_vat": 5420.21
     },
     {
+      "date": "2026-09-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 19304,
+      "clicks": 324,
+      "leads": 39,
+      "spend_vat": 7271.58,
+      "spend_no_vat": 5960.31
+    },
+    {
       "date": "2026-09-23",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3336,6 +4297,17 @@
       "leads": 22,
       "spend_vat": 5329.0,
       "spend_no_vat": 4368.03
+    },
+    {
+      "date": "2026-09-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 16514,
+      "clicks": 305,
+      "leads": 50,
+      "spend_vat": 8790.54,
+      "spend_no_vat": 7205.36
     },
     {
       "date": "2026-09-24",
@@ -3360,6 +4332,28 @@
       "spend_no_vat": 4924.68
     },
     {
+      "date": "2026-09-24",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 52704,
+      "clicks": 173,
+      "leads": 16,
+      "spend_vat": 2142.62,
+      "spend_no_vat": 1756.25
+    },
+    {
+      "date": "2026-09-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13926,
+      "clicks": 295,
+      "leads": 37,
+      "spend_vat": 7192.18,
+      "spend_no_vat": 5895.23
+    },
+    {
       "date": "2026-09-25",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3380,6 +4374,28 @@
       "leads": 14,
       "spend_vat": 4944.2,
       "spend_no_vat": 4052.62
+    },
+    {
+      "date": "2026-09-25",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 16767,
+      "clicks": 129,
+      "leads": 6,
+      "spend_vat": 1457.68,
+      "spend_no_vat": 1194.82
+    },
+    {
+      "date": "2026-09-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8032,
+      "clicks": 175,
+      "leads": 23,
+      "spend_vat": 3932.3,
+      "spend_no_vat": 3223.2
     },
     {
       "date": "2026-09-26",
@@ -3404,6 +4420,28 @@
       "spend_no_vat": 2784.3
     },
     {
+      "date": "2026-09-26",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 8156,
+      "clicks": 130,
+      "leads": 8,
+      "spend_vat": 1299.98,
+      "spend_no_vat": 1065.56
+    },
+    {
+      "date": "2026-09-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7896,
+      "clicks": 189,
+      "leads": 24,
+      "spend_vat": 4663.54,
+      "spend_no_vat": 3822.57
+    },
+    {
       "date": "2026-09-27",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3424,6 +4462,28 @@
       "leads": 15,
       "spend_vat": 6125.5,
       "spend_no_vat": 5020.9
+    },
+    {
+      "date": "2026-09-27",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 44448,
+      "clicks": 108,
+      "leads": 12,
+      "spend_vat": 2247.59,
+      "spend_no_vat": 1842.29
+    },
+    {
+      "date": "2026-09-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 6995,
+      "clicks": 173,
+      "leads": 27,
+      "spend_vat": 4680.76,
+      "spend_no_vat": 3836.69
     },
     {
       "date": "2026-09-28",
@@ -3448,6 +4508,28 @@
       "spend_no_vat": 3398.4
     },
     {
+      "date": "2026-09-28",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 14808,
+      "clicks": 71,
+      "leads": 7,
+      "spend_vat": 1432.57,
+      "spend_no_vat": 1174.24
+    },
+    {
+      "date": "2026-09-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11485,
+      "clicks": 350,
+      "leads": 38,
+      "spend_vat": 8598.29,
+      "spend_no_vat": 7047.78
+    },
+    {
       "date": "2026-09-29",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3470,6 +4552,28 @@
       "spend_no_vat": 6451.03
     },
     {
+      "date": "2026-09-29",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 23164,
+      "clicks": 119,
+      "leads": 9,
+      "spend_vat": 2529.53,
+      "spend_no_vat": 2073.39
+    },
+    {
+      "date": "2026-09-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11444,
+      "clicks": 293,
+      "leads": 26,
+      "spend_vat": 6968.21,
+      "spend_no_vat": 5711.65
+    },
+    {
       "date": "2026-09-30",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3490,6 +4594,28 @@
       "leads": 9,
       "spend_vat": 2746.21,
       "spend_no_vat": 2250.99
+    },
+    {
+      "date": "2026-09-30",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 11815,
+      "clicks": 59,
+      "leads": 7,
+      "spend_vat": 1176.12,
+      "spend_no_vat": 964.03
+    },
+    {
+      "date": "2026-09-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9834,
+      "clicks": 265,
+      "leads": 36,
+      "spend_vat": 6385.61,
+      "spend_no_vat": 5234.11
     },
     {
       "date": "2026-10-01",
@@ -3525,6 +4651,28 @@
       "spend_no_vat": 4736.57
     },
     {
+      "date": "2026-10-01",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 42981,
+      "clicks": 197,
+      "leads": 12,
+      "spend_vat": 2308.89,
+      "spend_no_vat": 1892.53
+    },
+    {
+      "date": "2026-10-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8190,
+      "clicks": 306,
+      "leads": 57,
+      "spend_vat": 7888.03,
+      "spend_no_vat": 6465.6
+    },
+    {
       "date": "2026-10-02",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3556,6 +4704,28 @@
       "leads": 22,
       "spend_vat": 5406.12,
       "spend_no_vat": 4431.25
+    },
+    {
+      "date": "2026-10-02",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 18271,
+      "clicks": 83,
+      "leads": 5,
+      "spend_vat": 1501.24,
+      "spend_no_vat": 1230.52
+    },
+    {
+      "date": "2026-10-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9071,
+      "clicks": 304,
+      "leads": 50,
+      "spend_vat": 7053.9,
+      "spend_no_vat": 5781.89
     },
     {
       "date": "2026-10-03",
@@ -3591,6 +4761,28 @@
       "spend_no_vat": 3453.46
     },
     {
+      "date": "2026-10-03",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 27031,
+      "clicks": 119,
+      "leads": 11,
+      "spend_vat": 1858.97,
+      "spend_no_vat": 1523.75
+    },
+    {
+      "date": "2026-10-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7817,
+      "clicks": 232,
+      "leads": 33,
+      "spend_vat": 5564.75,
+      "spend_no_vat": 4561.27
+    },
+    {
       "date": "2026-10-04",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3624,6 +4816,28 @@
       "spend_no_vat": 2994.59
     },
     {
+      "date": "2026-10-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 28623,
+      "clicks": 126,
+      "leads": 3,
+      "spend_vat": 1198.57,
+      "spend_no_vat": 982.43
+    },
+    {
+      "date": "2026-10-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11716,
+      "clicks": 329,
+      "leads": 43,
+      "spend_vat": 7982.74,
+      "spend_no_vat": 6543.23
+    },
+    {
       "date": "2026-10-05",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3644,6 +4858,28 @@
       "leads": 185,
       "spend_vat": 42055.96,
       "spend_no_vat": 34472.1
+    },
+    {
+      "date": "2026-10-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 17005,
+      "clicks": 74,
+      "leads": 5,
+      "spend_vat": 1305.85,
+      "spend_no_vat": 1070.37
+    },
+    {
+      "date": "2026-10-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9673,
+      "clicks": 239,
+      "leads": 37,
+      "spend_vat": 6417.98,
+      "spend_no_vat": 5260.64
     },
     {
       "date": "2026-10-06",
@@ -3668,6 +4904,28 @@
       "spend_no_vat": 46920.35
     },
     {
+      "date": "2026-10-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 22168,
+      "clicks": 101,
+      "leads": 8,
+      "spend_vat": 1229.18,
+      "spend_no_vat": 1007.52
+    },
+    {
+      "date": "2026-10-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11855,
+      "clicks": 270,
+      "leads": 38,
+      "spend_vat": 6614.94,
+      "spend_no_vat": 5422.08
+    },
+    {
       "date": "2026-10-07",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3688,6 +4946,28 @@
       "leads": 331,
       "spend_vat": 54924.12,
       "spend_no_vat": 45019.77
+    },
+    {
+      "date": "2026-10-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 41227,
+      "clicks": 161,
+      "leads": 4,
+      "spend_vat": 2367.33,
+      "spend_no_vat": 1940.43
+    },
+    {
+      "date": "2026-10-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11321,
+      "clicks": 273,
+      "leads": 49,
+      "spend_vat": 6599.38,
+      "spend_no_vat": 5409.33
     },
     {
       "date": "2026-10-08",
@@ -3712,6 +4992,28 @@
       "spend_no_vat": 42585.66
     },
     {
+      "date": "2026-10-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 66901,
+      "clicks": 298,
+      "leads": 20,
+      "spend_vat": 4243.03,
+      "spend_no_vat": 3477.89
+    },
+    {
+      "date": "2026-10-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12143,
+      "clicks": 262,
+      "leads": 28,
+      "spend_vat": 5499.15,
+      "spend_no_vat": 4507.5
+    },
+    {
       "date": "2026-10-09",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3732,6 +5034,28 @@
       "leads": 274,
       "spend_vat": 47000.51,
       "spend_no_vat": 38525.01
+    },
+    {
+      "date": "2026-10-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 19330,
+      "clicks": 93,
+      "leads": 7,
+      "spend_vat": 1295.66,
+      "spend_no_vat": 1062.02
+    },
+    {
+      "date": "2026-10-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 18000,
+      "clicks": 293,
+      "leads": 45,
+      "spend_vat": 7783.49,
+      "spend_no_vat": 6379.91
     },
     {
       "date": "2026-10-10",
@@ -3756,6 +5080,28 @@
       "spend_no_vat": 37253.46
     },
     {
+      "date": "2026-10-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 65986,
+      "clicks": 251,
+      "leads": 10,
+      "spend_vat": 3470.06,
+      "spend_no_vat": 2844.31
+    },
+    {
+      "date": "2026-10-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12779,
+      "clicks": 362,
+      "leads": 57,
+      "spend_vat": 8902.91,
+      "spend_no_vat": 7297.47
+    },
+    {
       "date": "2026-10-11",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3778,6 +5124,28 @@
       "spend_no_vat": 44320.78
     },
     {
+      "date": "2026-10-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 62714,
+      "clicks": 255,
+      "leads": 0,
+      "spend_vat": 2018.42,
+      "spend_no_vat": 1654.44
+    },
+    {
+      "date": "2026-10-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11136,
+      "clicks": 299,
+      "leads": 51,
+      "spend_vat": 8048.28,
+      "spend_no_vat": 6596.95
+    },
+    {
       "date": "2026-10-12",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3789,6 +5157,17 @@
       "spend_no_vat": 58302.17
     },
     {
+      "date": "2026-10-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12309,
+      "clicks": 302,
+      "leads": 32,
+      "spend_vat": 6596.78,
+      "spend_no_vat": 5407.2
+    },
+    {
       "date": "2026-10-13",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3798,6 +5177,17 @@
       "leads": 428,
       "spend_vat": 61611.62,
       "spend_no_vat": 50501.33
+    },
+    {
+      "date": "2026-10-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 17778,
+      "clicks": 343,
+      "leads": 61,
+      "spend_vat": 7860.79,
+      "spend_no_vat": 6443.27
     },
     {
       "date": "2026-10-14",
@@ -3822,6 +5212,28 @@
       "spend_no_vat": 35480.46
     },
     {
+      "date": "2026-10-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 49310,
+      "clicks": 388,
+      "leads": 8,
+      "spend_vat": 1387.14,
+      "spend_no_vat": 1137.0
+    },
+    {
+      "date": "2026-10-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10243,
+      "clicks": 235,
+      "leads": 30,
+      "spend_vat": 4829.19,
+      "spend_no_vat": 3958.35
+    },
+    {
       "date": "2026-10-15",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -3831,6 +5243,17 @@
       "leads": 262,
       "spend_vat": 43045.15,
       "spend_no_vat": 35282.91
+    },
+    {
+      "date": "2026-10-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 0,
+      "clicks": 0,
+      "leads": 4,
+      "spend_vat": 0.0,
+      "spend_no_vat": 0.0
     },
     {
       "date": "2026-10-16",
@@ -3855,6 +5278,17 @@
       "spend_no_vat": 34959.42
     },
     {
+      "date": "2026-10-16",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 8513,
+      "clicks": 25,
+      "leads": 4,
+      "spend_vat": 448.83,
+      "spend_no_vat": 367.89
+    },
+    {
       "date": "2026-10-17",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3875,6 +5309,28 @@
       "leads": 182,
       "spend_vat": 39676.79,
       "spend_no_vat": 32521.96
+    },
+    {
+      "date": "2026-10-17",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 46722,
+      "clicks": 197,
+      "leads": 6,
+      "spend_vat": 2141.79,
+      "spend_no_vat": 1755.57
+    },
+    {
+      "date": "2026-10-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 19948,
+      "clicks": 407,
+      "leads": 43,
+      "spend_vat": 11849.51,
+      "spend_no_vat": 9712.71
     },
     {
       "date": "2026-10-18",
@@ -3899,6 +5355,28 @@
       "spend_no_vat": 25207.3
     },
     {
+      "date": "2026-10-18",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 61524,
+      "clicks": 264,
+      "leads": 12,
+      "spend_vat": 1912.39,
+      "spend_no_vat": 1567.53
+    },
+    {
+      "date": "2026-10-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 27625,
+      "clicks": 515,
+      "leads": 57,
+      "spend_vat": 11797.04,
+      "spend_no_vat": 9669.7
+    },
+    {
       "date": "2026-10-19",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3919,6 +5397,28 @@
       "leads": 220,
       "spend_vat": 35525.81,
       "spend_no_vat": 29119.52
+    },
+    {
+      "date": "2026-10-19",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 66361,
+      "clicks": 338,
+      "leads": 16,
+      "spend_vat": 1979.87,
+      "spend_no_vat": 1622.84
+    },
+    {
+      "date": "2026-10-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 21790,
+      "clicks": 384,
+      "leads": 55,
+      "spend_vat": 8483.29,
+      "spend_no_vat": 6953.52
     },
     {
       "date": "2026-10-20",
@@ -3943,6 +5443,28 @@
       "spend_no_vat": 18583.65
     },
     {
+      "date": "2026-10-20",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 10906,
+      "clicks": 90,
+      "leads": 5,
+      "spend_vat": 507.47,
+      "spend_no_vat": 415.96
+    },
+    {
+      "date": "2026-10-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 18733,
+      "clicks": 374,
+      "leads": 50,
+      "spend_vat": 8716.56,
+      "spend_no_vat": 7144.72
+    },
+    {
       "date": "2026-10-21",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -3963,6 +5485,17 @@
       "leads": 105,
       "spend_vat": 16636.15,
       "spend_no_vat": 13636.19
+    },
+    {
+      "date": "2026-10-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9224,
+      "clicks": 263,
+      "leads": 28,
+      "spend_vat": 6174.71,
+      "spend_no_vat": 5061.24
     },
     {
       "date": "2026-10-22",
@@ -3987,6 +5520,17 @@
       "spend_no_vat": 10859.3
     },
     {
+      "date": "2026-10-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9769,
+      "clicks": 273,
+      "leads": 38,
+      "spend_vat": 6232.2,
+      "spend_no_vat": 5108.36
+    },
+    {
       "date": "2026-10-23",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4007,6 +5551,17 @@
       "leads": 101,
       "spend_vat": 17228.0,
       "spend_no_vat": 14121.31
+    },
+    {
+      "date": "2026-10-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8554,
+      "clicks": 293,
+      "leads": 40,
+      "spend_vat": 5908.6,
+      "spend_no_vat": 4843.11
     },
     {
       "date": "2026-10-24",
@@ -4031,6 +5586,17 @@
       "spend_no_vat": 12510.58
     },
     {
+      "date": "2026-10-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12017,
+      "clicks": 398,
+      "leads": 35,
+      "spend_vat": 7461.87,
+      "spend_no_vat": 6116.29
+    },
+    {
       "date": "2026-10-25",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4051,6 +5617,17 @@
       "leads": 83,
       "spend_vat": 13978.88,
       "spend_no_vat": 11458.1
+    },
+    {
+      "date": "2026-10-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 16674,
+      "clicks": 487,
+      "leads": 32,
+      "spend_vat": 8295.76,
+      "spend_no_vat": 6799.8
     },
     {
       "date": "2026-10-26",
@@ -4075,6 +5652,17 @@
       "spend_no_vat": 13156.41
     },
     {
+      "date": "2026-10-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7920,
+      "clicks": 234,
+      "leads": 22,
+      "spend_vat": 4832.1,
+      "spend_no_vat": 3960.74
+    },
+    {
       "date": "2026-10-27",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4095,6 +5683,17 @@
       "leads": 123,
       "spend_vat": 16903.34,
       "spend_no_vat": 13855.2
+    },
+    {
+      "date": "2026-10-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8679,
+      "clicks": 258,
+      "leads": 31,
+      "spend_vat": 5432.63,
+      "spend_no_vat": 4452.98
     },
     {
       "date": "2026-10-28",
@@ -4119,6 +5718,28 @@
       "spend_no_vat": 22184.42
     },
     {
+      "date": "2026-10-28",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 61376,
+      "clicks": 375,
+      "leads": 5,
+      "spend_vat": 2703.12,
+      "spend_no_vat": 2215.67
+    },
+    {
+      "date": "2026-10-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 7575,
+      "clicks": 226,
+      "leads": 31,
+      "spend_vat": 4901.03,
+      "spend_no_vat": 4017.24
+    },
+    {
       "date": "2026-10-29",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4141,6 +5762,28 @@
       "spend_no_vat": 24551.3
     },
     {
+      "date": "2026-10-29",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 78737,
+      "clicks": 601,
+      "leads": 8,
+      "spend_vat": 3236.42,
+      "spend_no_vat": 2652.8
+    },
+    {
+      "date": "2026-10-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11157,
+      "clicks": 279,
+      "leads": 30,
+      "spend_vat": 5053.31,
+      "spend_no_vat": 4142.06
+    },
+    {
       "date": "2026-10-30",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4150,6 +5793,28 @@
       "leads": 24,
       "spend_vat": 4769.08,
       "spend_no_vat": 3909.08
+    },
+    {
+      "date": "2026-10-30",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 60753,
+      "clicks": 438,
+      "leads": 6,
+      "spend_vat": 2452.0,
+      "spend_no_vat": 2009.84
+    },
+    {
+      "date": "2026-10-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11762,
+      "clicks": 264,
+      "leads": 32,
+      "spend_vat": 4775.75,
+      "spend_no_vat": 3914.55
     },
     {
       "date": "2026-10-31",
@@ -4174,6 +5839,28 @@
       "spend_no_vat": 26353.18
     },
     {
+      "date": "2026-10-31",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 77638,
+      "clicks": 580,
+      "leads": 11,
+      "spend_vat": 3531.31,
+      "spend_no_vat": 2894.52
+    },
+    {
+      "date": "2026-10-31",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12760,
+      "clicks": 326,
+      "leads": 31,
+      "spend_vat": 5738.76,
+      "spend_no_vat": 4703.9
+    },
+    {
       "date": "2026-11-01",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4194,6 +5881,28 @@
       "leads": 194,
       "spend_vat": 30826.93,
       "spend_no_vat": 25267.98
+    },
+    {
+      "date": "2026-11-01",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 27460,
+      "clicks": 225,
+      "leads": 3,
+      "spend_vat": 1131.98,
+      "spend_no_vat": 927.85
+    },
+    {
+      "date": "2026-11-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12950,
+      "clicks": 329,
+      "leads": 23,
+      "spend_vat": 5869.38,
+      "spend_no_vat": 4810.97
     },
     {
       "date": "2026-11-02",
@@ -4218,6 +5927,28 @@
       "spend_no_vat": 25224.98
     },
     {
+      "date": "2026-11-02",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 39258,
+      "clicks": 265,
+      "leads": 4,
+      "spend_vat": 1762.48,
+      "spend_no_vat": 1444.66
+    },
+    {
+      "date": "2026-11-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 12683,
+      "clicks": 354,
+      "leads": 41,
+      "spend_vat": 7394.36,
+      "spend_no_vat": 6060.95
+    },
+    {
       "date": "2026-11-03",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4238,6 +5969,28 @@
       "leads": 180,
       "spend_vat": 29822.87,
       "spend_no_vat": 24444.98
+    },
+    {
+      "date": "2026-11-03",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 74337,
+      "clicks": 491,
+      "leads": 9,
+      "spend_vat": 3567.28,
+      "spend_no_vat": 2924.0
+    },
+    {
+      "date": "2026-11-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10608,
+      "clicks": 296,
+      "leads": 36,
+      "spend_vat": 4858.43,
+      "spend_no_vat": 3982.32
     },
     {
       "date": "2026-11-04",
@@ -4262,6 +6015,28 @@
       "spend_no_vat": 25614.57
     },
     {
+      "date": "2026-11-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 94113,
+      "clicks": 541,
+      "leads": 5,
+      "spend_vat": 3171.37,
+      "spend_no_vat": 2599.48
+    },
+    {
+      "date": "2026-11-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11396,
+      "clicks": 313,
+      "leads": 31,
+      "spend_vat": 5124.39,
+      "spend_no_vat": 4200.32
+    },
+    {
       "date": "2026-11-05",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4282,6 +6057,28 @@
       "leads": 230,
       "spend_vat": 33479.05,
       "spend_no_vat": 27441.84
+    },
+    {
+      "date": "2026-11-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 68033,
+      "clicks": 493,
+      "leads": 8,
+      "spend_vat": 2662.28,
+      "spend_no_vat": 2182.2
+    },
+    {
+      "date": "2026-11-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8566,
+      "clicks": 221,
+      "leads": 41,
+      "spend_vat": 4823.54,
+      "spend_no_vat": 3953.72
     },
     {
       "date": "2026-11-06",
@@ -4306,6 +6103,28 @@
       "spend_no_vat": 29170.27
     },
     {
+      "date": "2026-11-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 65642,
+      "clicks": 389,
+      "leads": 8,
+      "spend_vat": 2383.59,
+      "spend_no_vat": 1953.76
+    },
+    {
+      "date": "2026-11-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11985,
+      "clicks": 233,
+      "leads": 24,
+      "spend_vat": 4169.84,
+      "spend_no_vat": 3417.9
+    },
+    {
       "date": "2026-11-07",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4326,6 +6145,28 @@
       "leads": 171,
       "spend_vat": 30158.18,
       "spend_no_vat": 24719.82
+    },
+    {
+      "date": "2026-11-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 52916,
+      "clicks": 356,
+      "leads": 7,
+      "spend_vat": 2301.33,
+      "spend_no_vat": 1886.34
+    },
+    {
+      "date": "2026-11-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 13054,
+      "clicks": 315,
+      "leads": 35,
+      "spend_vat": 5101.03,
+      "spend_no_vat": 4181.17
     },
     {
       "date": "2026-11-08",
@@ -4350,6 +6191,28 @@
       "spend_no_vat": 24864.55
     },
     {
+      "date": "2026-11-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 45822,
+      "clicks": 321,
+      "leads": 6,
+      "spend_vat": 1877.16,
+      "spend_no_vat": 1538.66
+    },
+    {
+      "date": "2026-11-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 10988,
+      "clicks": 317,
+      "leads": 37,
+      "spend_vat": 5088.18,
+      "spend_no_vat": 4170.64
+    },
+    {
       "date": "2026-11-09",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4370,6 +6233,28 @@
       "leads": 230,
       "spend_vat": 32202.96,
       "spend_no_vat": 26395.87
+    },
+    {
+      "date": "2026-11-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 102364,
+      "clicks": 388,
+      "leads": 11,
+      "spend_vat": 3246.99,
+      "spend_no_vat": 2661.47
+    },
+    {
+      "date": "2026-11-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11477,
+      "clicks": 332,
+      "leads": 35,
+      "spend_vat": 5743.92,
+      "spend_no_vat": 4708.13
     },
     {
       "date": "2026-11-10",
@@ -4394,6 +6279,28 @@
       "spend_no_vat": 23975.16
     },
     {
+      "date": "2026-11-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 108751,
+      "clicks": 538,
+      "leads": 60,
+      "spend_vat": 6192.87,
+      "spend_no_vat": 5076.12
+    },
+    {
+      "date": "2026-11-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9550,
+      "clicks": 272,
+      "leads": 21,
+      "spend_vat": 4817.51,
+      "spend_no_vat": 3948.78
+    },
+    {
       "date": "2026-11-11",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4414,6 +6321,28 @@
       "leads": 188,
       "spend_vat": 28662.5,
       "spend_no_vat": 23493.85
+    },
+    {
+      "date": "2026-11-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 125174,
+      "clicks": 528,
+      "leads": 43,
+      "spend_vat": 5415.66,
+      "spend_no_vat": 4439.07
+    },
+    {
+      "date": "2026-11-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11183,
+      "clicks": 311,
+      "leads": 32,
+      "spend_vat": 5299.12,
+      "spend_no_vat": 4343.54
     },
     {
       "date": "2026-11-12",
@@ -4438,6 +6367,28 @@
       "spend_no_vat": 23995.44
     },
     {
+      "date": "2026-11-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 164629,
+      "clicks": 623,
+      "leads": 44,
+      "spend_vat": 7813.11,
+      "spend_no_vat": 6404.19
+    },
+    {
+      "date": "2026-11-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8423,
+      "clicks": 242,
+      "leads": 35,
+      "spend_vat": 5476.39,
+      "spend_no_vat": 4488.84
+    },
+    {
       "date": "2026-11-13",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4458,6 +6409,28 @@
       "leads": 170,
       "spend_vat": 30174.14,
       "spend_no_vat": 24732.9
+    },
+    {
+      "date": "2026-11-13",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 113923,
+      "clicks": 494,
+      "leads": 43,
+      "spend_vat": 6669.22,
+      "spend_no_vat": 5466.57
+    },
+    {
+      "date": "2026-11-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 8424,
+      "clicks": 235,
+      "leads": 29,
+      "spend_vat": 4762.99,
+      "spend_no_vat": 3904.09
     },
     {
       "date": "2026-11-14",
@@ -4482,6 +6455,28 @@
       "spend_no_vat": 24242.03
     },
     {
+      "date": "2026-11-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 157256,
+      "clicks": 577,
+      "leads": 32,
+      "spend_vat": 7395.85,
+      "spend_no_vat": 6062.17
+    },
+    {
+      "date": "2026-11-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 11009,
+      "clicks": 329,
+      "leads": 29,
+      "spend_vat": 4841.58,
+      "spend_no_vat": 3968.51
+    },
+    {
       "date": "2026-11-15",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4502,6 +6497,28 @@
       "leads": 194,
       "spend_vat": 30169.12,
       "spend_no_vat": 24728.79
+    },
+    {
+      "date": "2026-11-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 167378,
+      "clicks": 594,
+      "leads": 40,
+      "spend_vat": 6096.04,
+      "spend_no_vat": 4996.75
+    },
+    {
+      "date": "2026-11-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 9254,
+      "clicks": 357,
+      "leads": 30,
+      "spend_vat": 5750.12,
+      "spend_no_vat": 4713.21
     },
     {
       "date": "2026-11-16",
@@ -4526,6 +6543,28 @@
       "spend_no_vat": 24631.34
     },
     {
+      "date": "2026-11-16",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 138338,
+      "clicks": 704,
+      "leads": 29,
+      "spend_vat": 5996.88,
+      "spend_no_vat": 4915.48
+    },
+    {
+      "date": "2026-11-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 15786,
+      "clicks": 461,
+      "leads": 36,
+      "spend_vat": 8304.72,
+      "spend_no_vat": 6807.15
+    },
+    {
       "date": "2026-11-17",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4546,6 +6585,28 @@
       "leads": 166,
       "spend_vat": 29513.3,
       "spend_no_vat": 24191.23
+    },
+    {
+      "date": "2026-11-17",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 122092,
+      "clicks": 639,
+      "leads": 24,
+      "spend_vat": 5506.89,
+      "spend_no_vat": 4513.84
+    },
+    {
+      "date": "2026-11-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 26270,
+      "clicks": 497,
+      "leads": 70,
+      "spend_vat": 10548.24,
+      "spend_no_vat": 8646.1
     },
     {
       "date": "2026-11-18",
@@ -4570,6 +6631,28 @@
       "spend_no_vat": 20588.32
     },
     {
+      "date": "2026-11-18",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 81478,
+      "clicks": 457,
+      "leads": 21,
+      "spend_vat": 5485.4,
+      "spend_no_vat": 4496.23
+    },
+    {
+      "date": "2026-11-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 26790,
+      "clicks": 487,
+      "leads": 58,
+      "spend_vat": 10343.9,
+      "spend_no_vat": 8478.61
+    },
+    {
       "date": "2026-11-19",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4590,6 +6673,28 @@
       "leads": 156,
       "spend_vat": 22810.21,
       "spend_no_vat": 18696.89
+    },
+    {
+      "date": "2026-11-19",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 44927,
+      "clicks": 241,
+      "leads": 15,
+      "spend_vat": 2150.86,
+      "spend_no_vat": 1763.0
+    },
+    {
+      "date": "2026-11-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 28810,
+      "clicks": 514,
+      "leads": 64,
+      "spend_vat": 8777.71,
+      "spend_no_vat": 7194.84
     },
     {
       "date": "2026-11-20",
@@ -4614,6 +6719,28 @@
       "spend_no_vat": 23727.56
     },
     {
+      "date": "2026-11-20",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 44566,
+      "clicks": 222,
+      "leads": 9,
+      "spend_vat": 3696.95,
+      "spend_no_vat": 3030.29
+    },
+    {
+      "date": "2026-11-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 20419,
+      "clicks": 468,
+      "leads": 46,
+      "spend_vat": 7561.54,
+      "spend_no_vat": 6197.98
+    },
+    {
       "date": "2026-11-21",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4634,6 +6761,28 @@
       "leads": 158,
       "spend_vat": 24875.88,
       "spend_no_vat": 20390.07
+    },
+    {
+      "date": "2026-11-21",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 102671,
+      "clicks": 524,
+      "leads": 13,
+      "spend_vat": 5757.26,
+      "spend_no_vat": 4719.07
+    },
+    {
+      "date": "2026-11-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 21692,
+      "clicks": 428,
+      "leads": 43,
+      "spend_vat": 8261.44,
+      "spend_no_vat": 6771.67
     },
     {
       "date": "2026-11-22",
@@ -4658,6 +6807,28 @@
       "spend_no_vat": 20313.95
     },
     {
+      "date": "2026-11-22",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 76820,
+      "clicks": 341,
+      "leads": 21,
+      "spend_vat": 4140.55,
+      "spend_no_vat": 3393.89
+    },
+    {
+      "date": "2026-11-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 33478,
+      "clicks": 639,
+      "leads": 63,
+      "spend_vat": 12880.5,
+      "spend_no_vat": 10557.79
+    },
+    {
       "date": "2026-11-23",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4678,6 +6849,28 @@
       "leads": 175,
       "spend_vat": 25617.83,
       "spend_no_vat": 20998.22
+    },
+    {
+      "date": "2026-11-23",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 27578,
+      "clicks": 114,
+      "leads": 7,
+      "spend_vat": 1999.33,
+      "spend_no_vat": 1638.8
+    },
+    {
+      "date": "2026-11-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 36811,
+      "clicks": 451,
+      "leads": 51,
+      "spend_vat": 8479.51,
+      "spend_no_vat": 6950.42
     },
     {
       "date": "2026-11-24",
@@ -4702,6 +6895,28 @@
       "spend_no_vat": 14521.57
     },
     {
+      "date": "2026-11-24",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 85154,
+      "clicks": 470,
+      "leads": 15,
+      "spend_vat": 3614.81,
+      "spend_no_vat": 2962.96
+    },
+    {
+      "date": "2026-11-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 30196,
+      "clicks": 559,
+      "leads": 52,
+      "spend_vat": 10473.9,
+      "spend_no_vat": 8585.16
+    },
+    {
       "date": "2026-11-25",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4722,6 +6937,28 @@
       "leads": 162,
       "spend_vat": 18287.06,
       "spend_no_vat": 14989.39
+    },
+    {
+      "date": "2026-11-25",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 124759,
+      "clicks": 757,
+      "leads": 9,
+      "spend_vat": 5640.93,
+      "spend_no_vat": 4623.71
+    },
+    {
+      "date": "2026-11-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 32574,
+      "clicks": 570,
+      "leads": 77,
+      "spend_vat": 10842.59,
+      "spend_no_vat": 8887.37
     },
     {
       "date": "2026-11-26",
@@ -4746,6 +6983,28 @@
       "spend_no_vat": 13943.84
     },
     {
+      "date": "2026-11-26",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 33338,
+      "clicks": 182,
+      "leads": 6,
+      "spend_vat": 3726.77,
+      "spend_no_vat": 3054.73
+    },
+    {
+      "date": "2026-11-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 29271,
+      "clicks": 522,
+      "leads": 66,
+      "spend_vat": 10533.45,
+      "spend_no_vat": 8633.98
+    },
+    {
       "date": "2026-11-27",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4766,6 +7025,17 @@
       "leads": 96,
       "spend_vat": 18956.71,
       "spend_no_vat": 15538.29
+    },
+    {
+      "date": "2026-11-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 23642,
+      "clicks": 450,
+      "leads": 55,
+      "spend_vat": 9967.43,
+      "spend_no_vat": 8170.02
     },
     {
       "date": "2026-11-28",
@@ -4790,6 +7060,28 @@
       "spend_no_vat": 14386.23
     },
     {
+      "date": "2026-11-28",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 55212,
+      "clicks": 109,
+      "leads": 6,
+      "spend_vat": 2251.02,
+      "spend_no_vat": 1845.1
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 30575,
+      "clicks": 602,
+      "leads": 72,
+      "spend_vat": 13803.74,
+      "spend_no_vat": 11314.54
+    },
+    {
       "date": "2026-11-29",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4812,6 +7104,28 @@
       "spend_no_vat": 11193.64
     },
     {
+      "date": "2026-11-29",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 88995,
+      "clicks": 222,
+      "leads": 16,
+      "spend_vat": 3137.93,
+      "spend_no_vat": 2572.07
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 28400,
+      "clicks": 545,
+      "leads": 62,
+      "spend_vat": 11816.42,
+      "spend_no_vat": 9685.59
+    },
+    {
       "date": "2026-11-30",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4832,6 +7146,28 @@
       "leads": 156,
       "spend_vat": 18631.86,
       "spend_no_vat": 15272.02
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 124164,
+      "clicks": 365,
+      "leads": 38,
+      "spend_vat": 5896.6,
+      "spend_no_vat": 4833.28
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 34494,
+      "clicks": 590,
+      "leads": 65,
+      "spend_vat": 11230.39,
+      "spend_no_vat": 9205.24
     },
     {
       "date": "2026-12-01",
@@ -4878,6 +7214,28 @@
       "spend_no_vat": 4849.02
     },
     {
+      "date": "2026-12-01",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 278688,
+      "clicks": 694,
+      "leads": 57,
+      "spend_vat": 8751.93,
+      "spend_no_vat": 7173.71
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 41736,
+      "clicks": 532,
+      "leads": 71,
+      "spend_vat": 11076.95,
+      "spend_no_vat": 9079.47
+    },
+    {
       "date": "2026-12-02",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -4920,6 +7278,28 @@
       "leads": 44,
       "spend_vat": 6322.86,
       "spend_no_vat": 5182.67
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 218319,
+      "clicks": 661,
+      "leads": 51,
+      "spend_vat": 8713.0,
+      "spend_no_vat": 7141.8
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 45346,
+      "clicks": 668,
+      "leads": 97,
+      "spend_vat": 15206.58,
+      "spend_no_vat": 12464.41
     },
     {
       "date": "2026-12-03",
@@ -4977,6 +7357,28 @@
       "spend_no_vat": 6227.7
     },
     {
+      "date": "2026-12-03",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 136970,
+      "clicks": 385,
+      "leads": 35,
+      "spend_vat": 6486.26,
+      "spend_no_vat": 5316.61
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 76796,
+      "clicks": 814,
+      "leads": 83,
+      "spend_vat": 15177.68,
+      "spend_no_vat": 12440.72
+    },
+    {
       "date": "2026-12-04",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -5030,6 +7432,28 @@
       "leads": 70,
       "spend_vat": 12863.24,
       "spend_no_vat": 10543.64
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 90395,
+      "clicks": 291,
+      "leads": 16,
+      "spend_vat": 4979.19,
+      "spend_no_vat": 4081.3
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 75397,
+      "clicks": 722,
+      "leads": 86,
+      "spend_vat": 14401.83,
+      "spend_no_vat": 11804.78
     },
     {
       "date": "2026-12-05",
@@ -5087,6 +7511,28 @@
       "spend_no_vat": 8396.8
     },
     {
+      "date": "2026-12-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 219789,
+      "clicks": 551,
+      "leads": 34,
+      "spend_vat": 8806.24,
+      "spend_no_vat": 7218.23
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 54840,
+      "clicks": 790,
+      "leads": 64,
+      "spend_vat": 16289.32,
+      "spend_no_vat": 13351.9
+    },
+    {
       "date": "2026-12-06",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -5140,6 +7586,28 @@
       "leads": 31,
       "spend_vat": 7130.67,
       "spend_no_vat": 5844.81
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 155475,
+      "clicks": 388,
+      "leads": 18,
+      "spend_vat": 5425.25,
+      "spend_no_vat": 4446.93
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 47255,
+      "clicks": 778,
+      "leads": 84,
+      "spend_vat": 19451.57,
+      "spend_no_vat": 15943.91
     },
     {
       "date": "2026-12-07",
@@ -5197,6 +7665,28 @@
       "spend_no_vat": 7486.73
     },
     {
+      "date": "2026-12-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 178979,
+      "clicks": 291,
+      "leads": 18,
+      "spend_vat": 4825.69,
+      "spend_no_vat": 3955.48
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 69437,
+      "clicks": 582,
+      "leads": 71,
+      "spend_vat": 12819.94,
+      "spend_no_vat": 10508.15
+    },
+    {
       "date": "2026-12-08",
       "channel": "ВК",
       "funnel": "Сайт",
@@ -5250,6 +7740,28 @@
       "leads": 105,
       "spend_vat": 17257.55,
       "spend_no_vat": 14145.53
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 130217,
+      "clicks": 248,
+      "leads": 34,
+      "spend_vat": 4809.47,
+      "spend_no_vat": 3942.19
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 48651,
+      "clicks": 577,
+      "leads": 86,
+      "spend_vat": 16842.95,
+      "spend_no_vat": 13805.7
     },
     {
       "date": "2026-12-09",
@@ -5318,6 +7830,39 @@
       "spend_no_vat": 11085.07
     },
     {
+      "date": "2026-12-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 146834,
+      "clicks": 379,
+      "leads": 48,
+      "spend_vat": 6546.03,
+      "spend_no_vat": 5365.6
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 15677,
+      "clicks": 201,
+      "leads": 42,
+      "spend_vat": 4470.05,
+      "spend_no_vat": 3663.98
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 51346,
+      "clicks": 625,
+      "leads": 86,
+      "spend_vat": 16919.83,
+      "spend_no_vat": 13868.71
+    },
+    {
       "date": "2026-12-10",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -5382,6 +7927,39 @@
       "leads": 70,
       "spend_vat": 14780.87,
       "spend_no_vat": 12115.47
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 120471,
+      "clicks": 271,
+      "leads": 31,
+      "spend_vat": 6554.31,
+      "spend_no_vat": 5372.39
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 18847,
+      "clicks": 238,
+      "leads": 35,
+      "spend_vat": 5102.87,
+      "spend_no_vat": 4182.68
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 54568,
+      "clicks": 685,
+      "leads": 98,
+      "spend_vat": 17393.89,
+      "spend_no_vat": 14257.29
     },
     {
       "date": "2026-12-11",
@@ -5450,6 +8028,39 @@
       "spend_no_vat": 12677.08
     },
     {
+      "date": "2026-12-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 118984,
+      "clicks": 354,
+      "leads": 43,
+      "spend_vat": 7159.04,
+      "spend_no_vat": 5868.07
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 24435,
+      "clicks": 414,
+      "leads": 43,
+      "spend_vat": 5828.29,
+      "spend_no_vat": 4777.29
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 58787,
+      "clicks": 761,
+      "leads": 99,
+      "spend_vat": 20817.74,
+      "spend_no_vat": 17063.72
+    },
+    {
       "date": "2026-12-12",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -5514,6 +8125,39 @@
       "leads": 81,
       "spend_vat": 14436.98,
       "spend_no_vat": 11833.59
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 148219,
+      "clicks": 662,
+      "leads": 13,
+      "spend_vat": 7822.4,
+      "spend_no_vat": 6411.8
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 18084,
+      "clicks": 511,
+      "leads": 38,
+      "spend_vat": 6425.04,
+      "spend_no_vat": 5266.43
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 41396,
+      "clicks": 720,
+      "leads": 90,
+      "spend_vat": 19808.95,
+      "spend_no_vat": 16236.84
     },
     {
       "date": "2026-12-13",
@@ -5582,6 +8226,39 @@
       "spend_no_vat": 9386.51
     },
     {
+      "date": "2026-12-13",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 151262,
+      "clicks": 699,
+      "leads": 10,
+      "spend_vat": 6867.78,
+      "spend_no_vat": 5629.33
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 21886,
+      "clicks": 465,
+      "leads": 50,
+      "spend_vat": 7495.01,
+      "spend_no_vat": 6143.45
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 46164,
+      "clicks": 771,
+      "leads": 78,
+      "spend_vat": 21420.61,
+      "spend_no_vat": 17557.88
+    },
+    {
       "date": "2026-12-14",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -5646,6 +8323,39 @@
       "leads": 75,
       "spend_vat": 15447.75,
       "spend_no_vat": 12662.09
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 77434,
+      "clicks": 254,
+      "leads": 6,
+      "spend_vat": 2968.57,
+      "spend_no_vat": 2433.25
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 13169,
+      "clicks": 188,
+      "leads": 27,
+      "spend_vat": 4037.15,
+      "spend_no_vat": 3309.14
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 42861,
+      "clicks": 618,
+      "leads": 72,
+      "spend_vat": 17291.41,
+      "spend_no_vat": 14173.29
     },
     {
       "date": "2026-12-15",
@@ -5714,6 +8424,39 @@
       "spend_no_vat": 14434.31
     },
     {
+      "date": "2026-12-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 134762,
+      "clicks": 236,
+      "leads": 6,
+      "spend_vat": 3875.66,
+      "spend_no_vat": 3176.77
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 17637,
+      "clicks": 306,
+      "leads": 27,
+      "spend_vat": 5913.27,
+      "spend_no_vat": 4846.94
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 46655,
+      "clicks": 716,
+      "leads": 93,
+      "spend_vat": 21604.68,
+      "spend_no_vat": 17708.75
+    },
+    {
       "date": "2026-12-16",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -5778,6 +8521,39 @@
       "leads": 57,
       "spend_vat": 14379.48,
       "spend_no_vat": 11786.46
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 147082,
+      "clicks": 263,
+      "leads": 12,
+      "spend_vat": 4119.42,
+      "spend_no_vat": 3376.57
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 15157,
+      "clicks": 224,
+      "leads": 36,
+      "spend_vat": 4787.94,
+      "spend_no_vat": 3924.54
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 53333,
+      "clicks": 746,
+      "leads": 95,
+      "spend_vat": 20081.4,
+      "spend_no_vat": 16460.16
     },
     {
       "date": "2026-12-17",
@@ -5846,6 +8622,39 @@
       "spend_no_vat": 14549.61
     },
     {
+      "date": "2026-12-17",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 9924,
+      "clicks": 20,
+      "leads": 0,
+      "spend_vat": 326.52,
+      "spend_no_vat": 267.64
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 13575,
+      "clicks": 188,
+      "leads": 28,
+      "spend_vat": 5235.38,
+      "spend_no_vat": 4291.3
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 43070,
+      "clicks": 694,
+      "leads": 96,
+      "spend_vat": 19320.41,
+      "spend_no_vat": 15836.4
+    },
+    {
       "date": "2026-12-18",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -5910,6 +8719,28 @@
       "leads": 111,
       "spend_vat": 19560.38,
       "spend_no_vat": 16033.1
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 12998,
+      "clicks": 153,
+      "leads": 23,
+      "spend_vat": 5022.57,
+      "spend_no_vat": 4116.86
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 59324,
+      "clicks": 857,
+      "leads": 98,
+      "spend_vat": 21780.63,
+      "spend_no_vat": 17852.98
     },
     {
       "date": "2026-12-19",
@@ -5978,6 +8809,39 @@
       "spend_no_vat": 11336.43
     },
     {
+      "date": "2026-12-19",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 17371,
+      "clicks": 101,
+      "leads": 0,
+      "spend_vat": 960.76,
+      "spend_no_vat": 787.51
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 12365,
+      "clicks": 170,
+      "leads": 38,
+      "spend_vat": 5564.79,
+      "spend_no_vat": 4561.3
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 44797,
+      "clicks": 761,
+      "leads": 84,
+      "spend_vat": 18061.15,
+      "spend_no_vat": 14804.22
+    },
+    {
       "date": "2026-12-20",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6042,6 +8906,39 @@
       "leads": 63,
       "spend_vat": 12736.97,
       "spend_no_vat": 10440.14
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "impressions": 9886,
+      "clicks": 55,
+      "leads": 0,
+      "spend_vat": 430.61,
+      "spend_no_vat": 352.96
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 15560,
+      "clicks": 215,
+      "leads": 34,
+      "spend_vat": 5991.8,
+      "spend_no_vat": 4911.31
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 44536,
+      "clicks": 902,
+      "leads": 87,
+      "spend_vat": 19228.48,
+      "spend_no_vat": 15761.05
     },
     {
       "date": "2026-12-21",
@@ -6110,6 +9007,28 @@
       "spend_no_vat": 11504.84
     },
     {
+      "date": "2026-12-21",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 9155,
+      "clicks": 133,
+      "leads": 27,
+      "spend_vat": 3062.63,
+      "spend_no_vat": 2510.35
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 77157,
+      "clicks": 1300,
+      "leads": 126,
+      "spend_vat": 25257.51,
+      "spend_no_vat": 20702.88
+    },
+    {
       "date": "2026-12-22",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6163,6 +9082,28 @@
       "leads": 89,
       "spend_vat": 16046.29,
       "spend_no_vat": 13152.7
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 16615,
+      "clicks": 210,
+      "leads": 30,
+      "spend_vat": 4935.65,
+      "spend_no_vat": 4045.61
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 77555,
+      "clicks": 1038,
+      "leads": 108,
+      "spend_vat": 20794.69,
+      "spend_no_vat": 17044.83
     },
     {
       "date": "2026-12-23",
@@ -6220,6 +9161,28 @@
       "spend_no_vat": 14656.01
     },
     {
+      "date": "2026-12-23",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 20469,
+      "clicks": 232,
+      "leads": 34,
+      "spend_vat": 5217.22,
+      "spend_no_vat": 4276.41
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 75777,
+      "clicks": 940,
+      "leads": 112,
+      "spend_vat": 20420.37,
+      "spend_no_vat": 16738.01
+    },
+    {
       "date": "2026-12-24",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6275,6 +9238,28 @@
       "spend_no_vat": 8981.74
     },
     {
+      "date": "2026-12-24",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 22332,
+      "clicks": 213,
+      "leads": 35,
+      "spend_vat": 5955.3,
+      "spend_no_vat": 4881.39
+    },
+    {
+      "date": "2026-12-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 65853,
+      "clicks": 884,
+      "leads": 67,
+      "spend_vat": 18125.49,
+      "spend_no_vat": 14856.96
+    },
+    {
       "date": "2026-12-25",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6306,6 +9291,28 @@
       "leads": 45,
       "spend_vat": 9613.4,
       "spend_no_vat": 7879.84
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 17559,
+      "clicks": 187,
+      "leads": 23,
+      "spend_vat": 4752.89,
+      "spend_no_vat": 3895.81
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 49945,
+      "clicks": 552,
+      "leads": 75,
+      "spend_vat": 10942.41,
+      "spend_no_vat": 8969.19
     },
     {
       "date": "2026-12-26",
@@ -6341,6 +9348,28 @@
       "spend_no_vat": 3492.3
     },
     {
+      "date": "2026-12-26",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 10066,
+      "clicks": 134,
+      "leads": 29,
+      "spend_vat": 3800.86,
+      "spend_no_vat": 3115.46
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 40687,
+      "clicks": 666,
+      "leads": 70,
+      "spend_vat": 15506.7,
+      "spend_no_vat": 12710.41
+    },
+    {
       "date": "2026-12-27",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6374,6 +9403,28 @@
       "spend_no_vat": 4142.45
     },
     {
+      "date": "2026-12-27",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 11460,
+      "clicks": 157,
+      "leads": 30,
+      "spend_vat": 4392.32,
+      "spend_no_vat": 3600.26
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 44777,
+      "clicks": 684,
+      "leads": 67,
+      "spend_vat": 17350.84,
+      "spend_no_vat": 14222.0
+    },
+    {
       "date": "2026-12-28",
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
@@ -6405,6 +9456,28 @@
       "leads": 29,
       "spend_vat": 5133.42,
       "spend_no_vat": 4207.72
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "impressions": 15481,
+      "clicks": 159,
+      "leads": 24,
+      "spend_vat": 4354.78,
+      "spend_no_vat": 3569.49
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "impressions": 73451,
+      "clicks": 726,
+      "leads": 73,
+      "spend_vat": 17643.4,
+      "spend_no_vat": 14461.8
     }
   ],
   "weekly": [
@@ -7743,7 +10816,7 @@
       "web_regs": 232.0,
       "mk_regs": 93.0,
       "watched_60": 45.03,
-      "orders": 9.0,
+      "orders": 10.0,
       "sales": 2.0,
       "revenue": 199980.0,
       "has_full_funnel": true
@@ -7766,6 +10839,46 @@
       "orders": 6.0,
       "sales": 2.0,
       "revenue": 199980.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w1",
+      "period_label": "Неделя 1 (01.12–06.12)",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 91603.0,
+      "spend_no_vat": 75084.43,
+      "leads": 485.0,
+      "web_regs": 448.0,
+      "mk_regs": 19.0,
+      "watched_60": 62.0,
+      "orders": 10.0,
+      "sales": 4.0,
+      "revenue": 399960.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w1",
+      "period_label": "Неделя 1 (01.12–06.12)",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "month": "2026-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 43161.87,
+      "spend_no_vat": 35378.58,
+      "leads": 211.0,
+      "web_regs": 190.0,
+      "mk_regs": 3.0,
+      "watched_60": 22.0,
+      "orders": 2.0,
+      "sales": 0.0,
+      "revenue": 0.0,
       "has_full_funnel": true
     },
     {
@@ -7863,7 +10976,7 @@
       "web_regs": 519.0,
       "mk_regs": 14.83,
       "watched_60": 74.14,
-      "orders": 17.0,
+      "orders": 18.0,
       "sales": 2.0,
       "revenue": 199980.0,
       "has_full_funnel": true
@@ -7884,6 +10997,66 @@
       "mk_regs": 0.0,
       "watched_60": 9.0,
       "orders": 3.0,
+      "sales": 2.0,
+      "revenue": 199980.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w2",
+      "period_label": "Неделя 2 (07.12–13.12)",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 126023.92,
+      "spend_no_vat": 103298.3,
+      "leads": 576.0,
+      "web_regs": 569.0,
+      "mk_regs": 19.0,
+      "watched_60": 107.0,
+      "orders": 17.0,
+      "sales": 5.0,
+      "revenue": 499950.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w2",
+      "period_label": "Неделя 2 (07.12–13.12)",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "spend_vat": 29325.31,
+      "spend_no_vat": 24037.14,
+      "leads": 186.0,
+      "web_regs": 183.0,
+      "mk_regs": 0.0,
+      "watched_60": 21.0,
+      "orders": 9.0,
+      "sales": 1.0,
+      "revenue": 965.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w2",
+      "period_label": "Неделя 2 (07.12–13.12)",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "month": "2026-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 44584.0,
+      "spend_no_vat": 36544.26,
+      "leads": 199.0,
+      "web_regs": 174.0,
+      "mk_regs": 5.0,
+      "watched_60": 28.0,
+      "orders": 4.0,
       "sales": 2.0,
       "revenue": 199980.0,
       "has_full_funnel": true
@@ -8009,6 +11182,66 @@
       "has_full_funnel": true
     },
     {
+      "period_id": "2026-12-w3",
+      "period_label": "Неделя 3 (14.12–20.12)",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 137368.17,
+      "spend_no_vat": 112596.86,
+      "leads": 659.0,
+      "web_regs": 538.0,
+      "mk_regs": 25.0,
+      "watched_60": 88.0,
+      "orders": 6.0,
+      "sales": 1.0,
+      "revenue": 99990.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w3",
+      "period_label": "Неделя 3 (14.12–20.12)",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "spend_vat": 36552.91,
+      "spend_no_vat": 29961.4,
+      "leads": 224.0,
+      "web_regs": 208.0,
+      "mk_regs": 0.0,
+      "watched_60": 37.0,
+      "orders": 7.0,
+      "sales": 1.0,
+      "revenue": 99990.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w3",
+      "period_label": "Неделя 3 (14.12–20.12)",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "month": "2026-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 12680.0,
+      "spend_no_vat": 10393.44,
+      "leads": 30.0,
+      "web_regs": 25.0,
+      "mk_regs": 4.0,
+      "watched_60": 12.0,
+      "orders": 0.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
       "period_id": "2026-12-w4",
       "period_label": "Неделя 4 (21.12–27.12)",
       "start_date": "2026-12-21",
@@ -8023,7 +11256,7 @@
       "web_regs": 330.0,
       "mk_regs": 254.15,
       "watched_60": 101.46,
-      "orders": 9.0,
+      "orders": 10.0,
       "sales": 2.0,
       "revenue": 199980.0,
       "has_full_funnel": true
@@ -8109,6 +11342,66 @@
       "has_full_funnel": true
     },
     {
+      "period_id": "2026-12-w4",
+      "period_label": "Неделя 4 (21.12–27.12)",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-27",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "spend_vat": 32116.87,
+      "spend_no_vat": 26325.3,
+      "leads": 208.0,
+      "web_regs": 164.0,
+      "mk_regs": 0.0,
+      "watched_60": 18.0,
+      "orders": 2.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w5",
+      "period_label": "Неделя 5 (28.12–31.12)",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-31",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "spend_vat": 4354.78,
+      "spend_no_vat": 3569.49,
+      "leads": 24.0,
+      "web_regs": 28.0,
+      "mk_regs": 0.0,
+      "watched_60": 6.0,
+      "orders": 0.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w5",
+      "period_label": "Неделя 5 (28.12–31.12)",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-31",
+      "month": "2026-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 0.0,
+      "spend_no_vat": 0.0,
+      "leads": 30.0,
+      "web_regs": 0.0,
+      "mk_regs": 0.0,
+      "watched_60": 0.0,
+      "orders": 0.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
       "period_id": "2026-11-01-08",
       "period_label": "01.11–08.11",
       "start_date": "2026-11-01",
@@ -8166,6 +11459,46 @@
       "orders": 0.0,
       "sales": 0.0,
       "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-01-08",
+      "period_label": "01.11–08.11",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-08",
+      "month": "2026-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 18857.47,
+      "spend_no_vat": 15456.94,
+      "leads": 50.0,
+      "web_regs": 48.0,
+      "mk_regs": 0.0,
+      "watched_60": 8.0,
+      "orders": 2.0,
+      "sales": 2.0,
+      "revenue": 199980.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-01-08",
+      "period_label": "01.11–08.11",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-08",
+      "month": "2026-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 42429.15,
+      "spend_no_vat": 34777.99,
+      "leads": 268.0,
+      "web_regs": 245.0,
+      "mk_regs": 7.0,
+      "watched_60": 47.0,
+      "orders": 8.0,
+      "sales": 4.0,
+      "revenue": 300935.0,
       "has_full_funnel": true
     },
     {
@@ -8229,6 +11562,46 @@
       "has_full_funnel": true
     },
     {
+      "period_id": "2026-11-09-15",
+      "period_label": "09.11–15.11",
+      "start_date": "2026-11-09",
+      "end_date": "2026-11-15",
+      "month": "2026-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 42829.74,
+      "spend_no_vat": 35106.34,
+      "leads": 273.0,
+      "web_regs": 243.0,
+      "mk_regs": 5.0,
+      "watched_60": 22.0,
+      "orders": 6.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-09-15",
+      "period_label": "09.11–15.11",
+      "start_date": "2026-11-09",
+      "end_date": "2026-11-15",
+      "month": "2026-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 36691.63,
+      "spend_no_vat": 30075.11,
+      "leads": 211.0,
+      "web_regs": 201.0,
+      "mk_regs": 20.0,
+      "watched_60": 47.0,
+      "orders": 7.0,
+      "sales": 2.0,
+      "revenue": 199980.0,
+      "has_full_funnel": true
+    },
+    {
       "period_id": "2026-11-16-22",
       "period_label": "16.11–22.11",
       "start_date": "2026-11-16",
@@ -8289,6 +11662,46 @@
       "has_full_funnel": true
     },
     {
+      "period_id": "2026-11-16-22",
+      "period_label": "16.11–22.11",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-22",
+      "month": "2026-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 32734.79,
+      "spend_no_vat": 26831.8,
+      "leads": 132.0,
+      "web_regs": 126.0,
+      "mk_regs": 5.0,
+      "watched_60": 23.0,
+      "orders": 2.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-16-22",
+      "period_label": "16.11–22.11",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-22",
+      "month": "2026-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 66678.05,
+      "spend_no_vat": 54654.14,
+      "leads": 380.0,
+      "web_regs": 363.0,
+      "mk_regs": 20.0,
+      "watched_60": 76.0,
+      "orders": 12.0,
+      "sales": 2.0,
+      "revenue": 199980.0,
+      "has_full_funnel": true
+    },
+    {
       "period_id": "2026-11-23-30",
       "period_label": "23.11–30.11",
       "start_date": "2026-11-23",
@@ -8346,6 +11759,46 @@
       "orders": 0.0,
       "sales": 0.0,
       "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-23-30",
+      "period_label": "23.11–30.11",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-30",
+      "month": "2026-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "spend_vat": 26267.39,
+      "spend_no_vat": 21530.65,
+      "leads": 97.0,
+      "web_regs": 98.0,
+      "mk_regs": 6.0,
+      "watched_60": 14.0,
+      "orders": 3.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-11-23-30",
+      "period_label": "23.11–30.11",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-30",
+      "month": "2026-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 87147.43,
+      "spend_no_vat": 71432.32,
+      "leads": 500.0,
+      "web_regs": 470.0,
+      "mk_regs": 31.0,
+      "watched_60": 91.0,
+      "orders": 15.0,
+      "sales": 5.0,
+      "revenue": 400925.0,
       "has_full_funnel": true
     },
     {
@@ -8549,6 +12002,26 @@
       "has_full_funnel": true
     },
     {
+      "period_id": "2026-12-w4",
+      "period_label": "Неделя 4 (21.12–27.12)",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-27",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 128398.01,
+      "spend_no_vat": 105244.27,
+      "leads": 625.0,
+      "web_regs": 546.0,
+      "mk_regs": 19.0,
+      "watched_60": 82.0,
+      "orders": 9.0,
+      "sales": 1.0,
+      "revenue": 99990.0,
+      "has_full_funnel": true
+    },
+    {
       "period_id": "2026-12-w5",
       "period_label": "Неделя 5 (28.12–31.12)",
       "start_date": "2026-12-28",
@@ -8560,7 +12033,7 @@
       "spend_vat": 10930.29,
       "spend_no_vat": 8959.25,
       "leads": 40.0,
-      "web_regs": 51.0,
+      "web_regs": 54.0,
       "mk_regs": 0.0,
       "watched_60": 5.0,
       "orders": 0.0,
@@ -8580,9 +12053,9 @@
       "spend_vat": 28112.69,
       "spend_no_vat": 23043.19,
       "leads": 151.0,
-      "web_regs": 61.0,
+      "web_regs": 66.0,
       "mk_regs": 51.0,
-      "watched_60": 11.0,
+      "watched_60": 15.0,
       "orders": 0.0,
       "sales": 0.0,
       "revenue": 0.0,
@@ -8621,8 +12094,28 @@
       "spend_no_vat": 0.0,
       "leads": 0.0,
       "web_regs": 1.0,
-      "mk_regs": 4.0,
+      "mk_regs": 5.0,
       "watched_60": 3.0,
+      "orders": 0.0,
+      "sales": 0.0,
+      "revenue": 0.0,
+      "has_full_funnel": true
+    },
+    {
+      "period_id": "2026-12-w5",
+      "period_label": "Неделя 5 (28.12–31.12)",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-31",
+      "month": "2026-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "spend_vat": 17643.4,
+      "spend_no_vat": 14461.8,
+      "leads": 73.0,
+      "web_regs": 101.0,
+      "mk_regs": 5.0,
+      "watched_60": 11.0,
       "orders": 0.0,
       "sales": 0.0,
       "revenue": 0.0,
@@ -9584,6 +13077,13 @@
     },
     {
       "date": "2026-10-28",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-10-28",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Инна",
@@ -9612,6 +13112,13 @@
     },
     {
       "date": "2026-10-29",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-10-29",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Инна",
@@ -9640,6 +13147,13 @@
     },
     {
       "date": "2026-10-30",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-10-30",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Инна",
@@ -9668,6 +13182,13 @@
     },
     {
       "date": "2026-10-31",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-10-31",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Инна",
@@ -9716,6 +13237,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-01",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-02",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -9742,6 +13277,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-02",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-03",
@@ -9772,6 +13321,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-03",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-04",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -9798,6 +13361,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-05",
@@ -9828,6 +13405,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-06",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -9854,6 +13445,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-07",
@@ -9884,6 +13489,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-08",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -9910,6 +13529,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-09",
@@ -9940,6 +13573,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-10",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -9966,6 +13613,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-11",
@@ -9996,6 +13657,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-12",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10022,6 +13697,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
     },
     {
       "date": "2026-11-13",
@@ -10052,6 +13741,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-13",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-14",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10080,6 +13783,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-15",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10108,6 +13825,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 5300.0
+    },
+    {
       "date": "2026-11-16",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10136,6 +13867,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-16",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-17",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10162,6 +13907,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-17",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
     },
     {
       "date": "2026-11-18",
@@ -10192,6 +13951,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-18",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-19",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10218,6 +13991,20 @@
       "funnel": "Сайт",
       "specialist": "Оля",
       "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-19",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
     },
     {
       "date": "2026-11-20",
@@ -10248,6 +14035,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-20",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-21",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10276,6 +14077,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-21",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-22",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10304,6 +14119,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-22",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-23",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10332,6 +14161,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-11-23",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 10000.0
+    },
+    {
       "date": "2026-11-24",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10357,6 +14200,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-24",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10392,6 +14249,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-25",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10427,6 +14298,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-26",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10455,6 +14340,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-27",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10483,6 +14382,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10511,6 +14424,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10539,6 +14466,20 @@
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
+      "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
       "plan_budget": 10000.0
     },
     {
@@ -10560,6 +14501,13 @@
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
       "plan_budget": 5000.0
     },
     {
@@ -10577,6 +14525,13 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-02",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10588,6 +14543,13 @@
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
       "plan_budget": 5000.0
     },
     {
@@ -10605,6 +14567,13 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-03",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10627,6 +14596,13 @@
     },
     {
       "date": "2026-12-03",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-03",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10638,6 +14614,13 @@
       "funnel": "Сайт",
       "specialist": "Алина",
       "plan_budget": 8000.0
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
     },
     {
       "date": "2026-12-04",
@@ -10662,6 +14645,13 @@
     },
     {
       "date": "2026-12-04",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-04",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10675,6 +14665,13 @@
       "plan_budget": 8000.0
     },
     {
+      "date": "2026-12-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-05",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10697,6 +14694,13 @@
     },
     {
       "date": "2026-12-05",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-05",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10710,6 +14714,13 @@
       "plan_budget": 8000.0
     },
     {
+      "date": "2026-12-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-06",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10732,6 +14743,13 @@
     },
     {
       "date": "2026-12-06",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-06",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10745,6 +14763,13 @@
       "plan_budget": 8000.0
     },
     {
+      "date": "2026-12-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-07",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10767,6 +14792,13 @@
     },
     {
       "date": "2026-12-07",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-07",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10778,6 +14810,13 @@
       "funnel": "Сайт",
       "specialist": "Алина",
       "plan_budget": 8000.0
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
     },
     {
       "date": "2026-12-08",
@@ -10802,6 +14841,13 @@
     },
     {
       "date": "2026-12-08",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-08",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10815,6 +14861,13 @@
       "plan_budget": 8000.0
     },
     {
+      "date": "2026-12-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
       "date": "2026-12-09",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10837,6 +14890,13 @@
     },
     {
       "date": "2026-12-09",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-09",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10854,6 +14914,20 @@
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
       "plan_budget": 5000.0
     },
     {
@@ -10879,6 +14953,13 @@
     },
     {
       "date": "2026-12-10",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-10",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10899,6 +14980,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-11",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -10921,6 +15016,13 @@
     },
     {
       "date": "2026-12-11",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-11",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10938,6 +15040,20 @@
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
       "plan_budget": 5000.0
     },
     {
@@ -10963,6 +15079,13 @@
     },
     {
       "date": "2026-12-12",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-12",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -10983,6 +15106,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-13",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11001,6 +15138,13 @@
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Алиса",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
       "plan_budget": 5000.0
     },
     {
@@ -11025,6 +15169,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-14",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11043,6 +15201,13 @@
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Алиса",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
       "plan_budget": 5000.0
     },
     {
@@ -11067,6 +15232,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-15",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11085,6 +15264,13 @@
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Алиса",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
       "plan_budget": 5000.0
     },
     {
@@ -11109,6 +15295,20 @@
       "plan_budget": 5000.0
     },
     {
+      "date": "2026-12-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-16",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11131,6 +15331,13 @@
     },
     {
       "date": "2026-12-16",
+      "channel": "ОК",
+      "funnel": "Сайт",
+      "specialist": "Алина",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-16",
       "channel": "ВК",
       "funnel": "Сайт",
       "specialist": "Оля",
@@ -11148,6 +15355,20 @@
       "channel": "ВК",
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
       "plan_budget": 5000.0
     },
     {
@@ -11193,6 +15414,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-18",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11235,6 +15470,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-19",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11277,6 +15526,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-20",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11319,6 +15582,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-21",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11359,6 +15636,20 @@
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-22",
@@ -11394,6 +15685,20 @@
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-23",
@@ -11429,6 +15734,20 @@
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-24",
@@ -11452,6 +15771,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-24",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-25",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11471,6 +15804,20 @@
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 10000.0
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-26",
@@ -11494,6 +15841,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-27",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11515,6 +15876,20 @@
       "plan_budget": 10000.0
     },
     {
+      "date": "2026-12-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-28",
       "channel": "ВК",
       "funnel": "Сенлер",
@@ -11534,6 +15909,20 @@
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-29",
@@ -11557,11 +15946,25 @@
       "plan_budget": 15000.0
     },
     {
+      "date": "2026-12-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
       "date": "2026-12-30",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Алина",
-      "plan_budget": 30000.0
+      "plan_budget": 27000.0
     },
     {
       "date": "2026-12-30",
@@ -11573,16 +15976,37 @@
     {
       "date": "2026-12-30",
       "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "ВК",
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     },
     {
       "date": "2026-12-31",
       "channel": "ВК",
       "funnel": "Сенлер",
       "specialist": "Алина",
-      "plan_budget": 30000.0
+      "plan_budget": 27000.0
     },
     {
       "date": "2026-12-31",
@@ -11594,21 +16018,1344 @@
     {
       "date": "2026-12-31",
       "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "ВК",
       "funnel": "ВБ менеджер старт",
       "specialist": "Оля",
       "plan_budget": 15000.0
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-03",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-04",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-05",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-06",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-07",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-08",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-09",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-10",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-11",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-12",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-13",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-14",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-15",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-16",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-17",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-18",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-19",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-20",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-21",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-22",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-23",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-24",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-25",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-26",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-27",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-28",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-29",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-30",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алина",
+      "plan_budget": 27000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Наташа",
+      "plan_budget": 5000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "ВК",
+      "funnel": "Сенлер",
+      "specialist": "Алиса",
+      "plan_budget": 3000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "ВК",
+      "funnel": "ВБ менеджер старт",
+      "specialist": "Оля",
+      "plan_budget": 15000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "Яндекс",
+      "funnel": "Сайт",
+      "specialist": "Андрей",
+      "plan_budget": 20000.0
+    },
+    {
+      "date": "2027-01-31",
+      "channel": "Яндекс",
+      "funnel": "ВБ менеджер (стажировка)",
+      "specialist": "Андрей",
+      "plan_budget": 5000.0
     }
   ],
   "audit": {
     "dec_weekly_parsed": {
-      "spend_vat": 2061069.95,
-      "leads": 9127.0,
-      "web_regs": 4317.0,
-      "mk_regs": 1577.0,
-      "watched_60": 948.0,
-      "orders": 154.0,
-      "sales": 49.0,
-      "revenue": 4477110.7
+      "spend_vat": 2764882.19,
+      "leads": 12657.0,
+      "web_regs": 7499.0,
+      "mk_regs": 1677.0,
+      "watched_60": 1446.0,
+      "orders": 223.0,
+      "sales": 64.0,
+      "revenue": 5877935.7
     },
     "dec_sheet_month_total": {
       "spend_vat": 3279306.72,
@@ -11620,7 +17367,7 @@
       "sales": 67.0,
       "revenue": 6364253.55
     },
-    "dec_plan_budget_total": 2189000.0,
-    "dec_daily_spend_vat_total": 2052080.3
+    "dec_plan_budget_total": 2914000.0,
+    "dec_daily_spend_vat_total": 2755891.65
   }
 }

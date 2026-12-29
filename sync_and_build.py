@@ -27,18 +27,25 @@ DAILY_ID = "1FK-QQnN5HGX0FYJ35bdfPMuk4M6oNsqS8f1I34YQP1o"
 
 VAT_RATE = 1.22  # +22% НДС (подтверждено по формуле CPL в листах ВК без НДС)
 
-# Активные каналы в дашборде (остальные вернём, когда подключим их к SCAN)
-ALLOWED_CHANNELS = {"ВК"}
+# Активные каналы в дашборде (только те, что подключены к SCAN)
+ALLOWED_CHANNELS = {"ВК", "Яндекс", "ОК"}
 
-# Листы ежедневной таблицы, относящиеся к ВК
-VK_DAILY_KEYS = {
-    "vk_senler_total",
-    "vk_senler_specs",
-    "vk_site_total",
-    "vk_site_specs",
-    "vk_site_start",
-    "vk_three",
-    "vk_intro",
+# Маппинг листов ежедневной таблицы к каналам
+DAILY_KEY_CHANNEL = {
+    "vk_senler_total": "ВК",
+    "vk_senler_specs": "ВК",
+    "vk_site_total": "ВК",
+    "vk_site_specs": "ВК",
+    "vk_site_start": "ВК",
+    "vk_three": "ВК",
+    "vk_intro": "ВК",
+    "ok_daily": "ОК",
+    "yd_daily": "Яндекс",
+    "yd_vbm": "Яндекс",
+    "avito_total": "Авито",
+    "avito_vbm": "Авито",
+    "avito_vbm_start": "Авито",
+    "tg_daily": "Telegram",
 }
 
 PASSPORT_TABS = [
@@ -135,7 +142,6 @@ def sync_from_google():
         "nov_analytics", "nov_budget", "nov_budget_dist",
         "vk_three", "vk_intro",
     }
-    only_vk = ALLOWED_CHANNELS == {"ВК"}
     for key, tab in PASSPORT_TABS:
         out = RAW_DIR / f"p_{key}.csv"
         if key in skip_if_exists and out.exists():
@@ -143,7 +149,7 @@ def sync_from_google():
         _export_sheet_csv(PASSPORT_ID, key, str(out), tab)
         time.sleep(0.5)
     for key, tab in DAILY_TABS:
-        if only_vk and key not in VK_DAILY_KEYS:
+        if ALLOWED_CHANNELS and DAILY_KEY_CHANNEL.get(key) not in ALLOWED_CHANNELS:
             continue
         out = RAW_DIR / f"d_{key}.csv"
         if key in skip_if_exists and out.exists():
@@ -696,9 +702,11 @@ def parse_oct_budget_dist():
     return out
 
 
-def merge_scan_vk_weekly(all_weekly, all_daily):
-    """Подмешивает сквозную аналитику ВК за ноябрь–декабрь из raw/scan_vk_weekly.json."""
-    scan_path = RAW_DIR / "scan_vk_weekly.json"
+def merge_scan_weekly(all_weekly, all_daily):
+    """Подмешивает сквозную аналитику (ВК, Яндекс, ОК) за ноябрь–декабрь из raw/scan_weekly.json."""
+    scan_path = RAW_DIR / "scan_weekly.json"
+    if not scan_path.exists():
+        scan_path = RAW_DIR / "scan_vk_weekly.json"
     if not scan_path.exists():
         return all_weekly, 0
 
@@ -782,9 +790,9 @@ def main():
         sync_from_google()
 
     if args.sync_scan or args.sync_all:
-        print("Скачиваю свежую сквозную аналитику ВК из SCAN analytics...")
+        print("Скачиваю свежую сквозную аналитику (ВК, Яндекс, ОК) из SCAN analytics...")
         subprocess.run(
-            [os.sys.executable, str(BASE_DIR / "scan_client.py"), "--sync-vk"],
+            [os.sys.executable, str(BASE_DIR / "scan_client.py"), "--sync-all"],
             check=True,
         )
 
@@ -795,9 +803,9 @@ def main():
 
     all_weekly = sep_weekly + oct_weekly + nov_weekly + dec_weekly
     all_daily = parse_all_daily()
-    all_weekly, scan_applied = merge_scan_vk_weekly(all_weekly, all_daily)
+    all_weekly, scan_applied = merge_scan_weekly(all_weekly, all_daily)
     if scan_applied:
-        print(f"Подключена сквозная аналитика ВК из SCAN: обновлено/добавлено {scan_applied} недельных записей (ноябрь–декабрь).")
+        print(f"Подключена сквозная аналитика из SCAN: обновлено/добавлено {scan_applied} недельных записей (ноябрь–декабрь).")
     all_plan = (
         parse_oct_budget_dist()
         + parse_budget_grid("p_nov_budget.csv")
