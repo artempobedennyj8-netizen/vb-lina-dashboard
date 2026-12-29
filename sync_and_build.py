@@ -214,16 +214,12 @@ def norm_funnel(raw, channel=""):
         return "Основная"
     if "сенлер" in s:
         return "Сенлер"
-    if "новая воронка" in s or ("старт" in s and ("менедж" in s or "стаж" in s or channel == "ВК")):
-        return "ВБ менеджер старт"
-    if "стаж" in s or "вб менеджер" in s or "посадка 2" in s:
-        return "ВБ менеджер (стажировка)"
+    if "новая воронка" in s or "старт" in s or "стаж" in s or "вб менеджер" in s or "посадка 2" in s:
+        return "Стажировка"
     if "три посадки" in s:
         return "Три посадки"
-    if "вводн" in s:
-        return "Вводный урок"
-    if "сайт" in s or "ок" in s or "авито" in s:
-        return "Сайт"
+    if "вводн" in s or "сайт" in s or "ок" in s or "авито" in s:
+        return "Сайт — вводный урок"
     return raw.strip()
 
 
@@ -533,75 +529,71 @@ def parse_all_daily():
         vat_included=True, max_date="2026-11-30",
     ))
 
-    # 2. ВК Сайт: за декабрь берём разбивку по спецам, за январь–ноябрь — общий лист vk2026 посадка авито
+    # 2. ВК Сайт — вводный урок: за декабрь берём разбивку по спецам, за январь–ноябрь — общий лист vk2026 посадка авито
     records.extend(parse_vk_specs_sheet(
-        "d_vk_site_specs.csv", "Сайт",
+        "d_vk_site_specs.csv", "Сайт — вводный урок",
         [("Алина", 1, 2, 3), ("Оля", 5, 6, 7)],
     ))
     records.extend(parse_daily_standard(
-        "d_vk_site_total.csv", "ВК", "Сайт", "Общий (до дек.)",
+        "d_vk_site_total.csv", "ВК", "Сайт — вводный урок", "Общий (до дек.)",
         {"date": 1, "clicks": 2, "leads": 3, "spend": 5},
         vat_included=True, max_date="2026-11-30",
     ))
 
-    # 3. ВК ВБ менеджер старт (Оля)
+    # 3. ВК Стажировка (Оля)
     records.extend(parse_daily_standard(
-        "d_vk_site_start.csv", "ВК", "ВБ менеджер старт", "Оля",
+        "d_vk_site_start.csv", "ВК", "Стажировка", "Оля",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
 
     # 4. ОК (Алина)
     records.extend(parse_daily_standard(
-        "d_ok_daily.csv", "ОК", "Сайт", "Алина",
+        "d_ok_daily.csv", "ОК", "Сайт — вводный урок", "Алина",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
 
-    # 5. Яндекс Директ Сайт (Андрей) и ВБ менеджер (Андрей)
+    # 5. Яндекс Директ Сайт — вводный урок (Андрей) и Стажировка (Андрей)
     records.extend(parse_daily_standard(
-        "d_yd_daily.csv", "Яндекс", "Сайт", "Андрей",
+        "d_yd_daily.csv", "Яндекс", "Сайт — вводный урок", "Андрей",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
     records.extend(parse_daily_standard(
-        "d_yd_vbm.csv", "Яндекс", "ВБ менеджер (стажировка)", "Андрей",
+        "d_yd_vbm.csv", "Яндекс", "Стажировка", "Андрей",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
 
     # 6. Авито Сайт: на листе «Авито2026 общий» есть отдельные блоки Андрей (кол. 12..21) и Эдуард (кол. 23..32)
     records.extend(parse_daily_standard(
-        "d_avito_total.csv", "Авито", "Сайт", "Андрей",
+        "d_avito_total.csv", "Авито", "Сайт — вводный урок", "Андрей",
         {"date": 12, "impressions": 13, "clicks": 15, "leads": 18, "spend": 20},
         vat_included=True,
     ))
     records.extend(parse_daily_standard(
-        "d_avito_total.csv", "Авито", "Сайт", "Эдуард",
+        "d_avito_total.csv", "Авито", "Сайт — вводный урок", "Эдуард",
         {"date": 23, "impressions": 24, "clicks": 26, "leads": 29, "spend": 31},
         vat_included=True,
     ))
 
-    # 7. Авито ВБ менеджер и ВБ менеджер старт (Андрей)
+    # 7. Авито Стажировка (Андрей)
     records.extend(parse_daily_standard(
-        "d_avito_vbm.csv", "Авито", "ВБ менеджер (стажировка)", "Андрей",
+        "d_avito_vbm.csv", "Авито", "Стажировка", "Андрей",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
     records.extend(parse_daily_standard(
-        "d_avito_vbm_start.csv", "Авито", "ВБ менеджер старт", "Андрей",
+        "d_avito_vbm_start.csv", "Авито", "Стажировка", "Андрей",
         {"date": 1, "impressions": 2, "clicks": 3, "leads": 5, "spend": 9},
         vat_included=True,
     ))
 
-    # 8. Прочие посадки 2026 (ВК три посадки, ВК вводный урок, Telegram)
+    # 8. ВК вводный урок (исторический янв–мар -> объединяем с «Сайт — вводный урок»), Telegram
+    #    («Три посадки» убраны по решению пользователя как архивный осенний тест)
     records.extend(parse_daily_standard(
-        "d_vk_three.csv", "ВК", "Три посадки", "Общий",
-        {"date": 1, "clicks": 2, "leads": 3, "spend": 5},
-        vat_included=True,
-    ))
-    records.extend(parse_daily_standard(
-        "d_vk_intro.csv", "ВК", "Вводный урок", "Общий",
+        "d_vk_intro.csv", "ВК", "Сайт — вводный урок", "Общий (до дек.)",
         {"date": 1, "clicks": 2, "leads": 3, "spend": 5},
         vat_included=True,
     ))
@@ -635,7 +627,7 @@ def parse_budget_grid(filename):
         # В Бюджет_декабрь: Площадка='VK ADS', Посадка='ОК/сайт' — это канал ОК, посадка Сайт
         if "ок" in raw_fn.lower() or "ок" in raw_ch.lower():
             ch = "ОК"
-            fn = "Сайт"
+            fn = "Сайт — вводный урок"
         else:
             ch = norm_channel(raw_ch)
             fn = norm_funnel(raw_fn, ch)
@@ -675,9 +667,9 @@ def parse_oct_budget_dist():
         if not raw_sp:
             continue
         if "ок" in raw_dir.lower():
-            ch, fn = "ОК", "Сайт"
+            ch, fn = "ОК", "Сайт — вводный урок"
         elif "авито" in raw_dir.lower():
-            ch, fn = "ВК", "Сайт"
+            ch, fn = "ВК", "Сайт — вводный урок"
         else:
             ch, fn = "ВК", "Сенлер"
         cols.append((c, ch, fn, norm_spec(raw_sp)))

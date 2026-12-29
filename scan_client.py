@@ -186,16 +186,16 @@ VK_TERM_TO_SPEC = {
 TITLE_TO_FUNNEL_BY_CHANNEL = {
     "ВК": {
         'Участник вебинара "Менеджер WILDBERRIES"': "Сенлер",
-        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
-        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер старт",
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт — вводный урок",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "Стажировка",
     },
     "Яндекс": {
-        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
-        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер (стажировка)",
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт — вводный урок",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "Стажировка",
     },
     "ОК": {
-        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт",
-        'Участник вводного урока "Стажировка менеджера Wildberries"': "ВБ менеджер (стажировка)",
+        'Участник вводного урока "Менеджер WILDBERRIES"': "Сайт — вводный урок",
+        'Участник вводного урока "Стажировка менеджера Wildberries"': "Стажировка",
     },
 }
 
@@ -287,10 +287,10 @@ def sync_scan_weekly(token: str, months: list[str], out_path: Path, allowed_chan
                 depth_by_ch_spec[(channel, spec)]["w60_stage"] += users
 
         for (channel, spec), d_vals in depth_by_ch_spec.items():
-            stage_fn = "ВБ менеджер старт" if channel == "ВК" else "ВБ менеджер (стажировка)"
+            stage_fn = "Стажировка"
             if d_vals["w60_stage"] > 0 and (channel, stage_fn, spec) in agg:
                 agg[(channel, stage_fn, spec)]["watched_60"] += round(d_vals["w60_stage"], 2)
-            wb_funnels = [fn for fn in ("Сенлер", "Сайт") if (channel, fn, spec) in agg]
+            wb_funnels = [fn for fn in ("Сенлер", "Сайт — вводный урок") if (channel, fn, spec) in agg]
             tot_u = sum(agg[(channel, fn, spec)]["web_regs"] for fn in wb_funnels)
             if tot_u > 0:
                 for fn in wb_funnels:
